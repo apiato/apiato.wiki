@@ -278,3 +278,4 @@ Check out the `overrideDefaultFractalSerializer()` inside the `boot()` function 
 ### More
 For more details check out this [link](https://github.com/dingo/api/wiki/Errors-And-Error-Responses)
 
+

@@ -1,7 +1,6 @@
 Users often need to control the data request, thus the MEGA API support out of the box the most useful parameters.
 
 
-
 ### Parameters
 *(You can include these parameters on almost every `[GET]` endpoint).*
 
@@ -91,4 +90,5 @@ For more details on these parameters check out these links:
 
 - [l5-repository](https://github.com/andersao/l5-repository#example-the-criteria)
 - [Fractal Transformers](http://fractal.thephpleague.com/transformers/)
+
 

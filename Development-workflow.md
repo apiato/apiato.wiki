@@ -57,3 +57,4 @@
 1. Check the environments variables in the `server/.env` and `server/phpunit.xml` files.
 
 1. Check all the files in the `server/config`.
+

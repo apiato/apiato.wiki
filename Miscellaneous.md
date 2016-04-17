@@ -7,3 +7,4 @@ For more controll of the function (print in terminal or only in Log file) open t
 The `debugDatabaseQueries` function is defined in the `server/src/Services/Core/Framework/Traits/MasterServiceProviderTrait.php` file.
 
 
+
