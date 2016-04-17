@@ -1,4 +1,3 @@
-#API Documentation Generator
 Generate an API Documenation from the DocBlock in the Routes files.
 
 ### Requirement

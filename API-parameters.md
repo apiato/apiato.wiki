@@ -1,5 +1,3 @@
-##API Parameters
-
 Users often need to control the data request, thus the MEGA API support out of the box the most useful parameters.
 
 
