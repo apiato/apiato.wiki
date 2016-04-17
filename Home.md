@@ -9,7 +9,10 @@ You MUST read it's little cute [Documentation](https://github.com/Mahmoudz/Frees
 
 
 
-### MEGA API Folder Structure (Using the Freestyle Architecture):
+### MEGA API Folder Structure 
+(Using the Freestyle Architecture):
+
+Your App code is decoupled from the framework and lives inside the `src` directory. As well it's decoupled from the vendor packages with the help of the `src/Services/Core` directory.
 
 <pre>
 
