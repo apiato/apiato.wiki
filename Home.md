@@ -1,1 +1,1 @@
-Welcome to the MEGA-API wiki!
+#Welcome to the MEGA API wiki
