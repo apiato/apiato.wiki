@@ -44,11 +44,11 @@
 
 1. If the `Controller` expected to receive Data, create a `Request` and define the Validation rules.
 
-1. Create a `Command` and write all the business logic here. 
+1. Create a `Task` and write all the business logic here. 
 
-1. If the `Command` needs to deal with Data, inject the Model `Repository`
+1. If the `Task` needs to deal with Data, inject the Model `Repository`
 
-1. If the `Command` is collecting data, create a `Criteria` to apply some conditions on the query.
+1. If the `Task` is collecting data, create a `Criteria` to apply some conditions on the query.
 
 1. Go back to the `Test` file of the `Endpoint`, and write the tests and assertions of the success and failre scnarios.
 
