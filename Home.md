@@ -89,36 +89,41 @@ sudo chmod -R 777 storage && sudo chmod -R 777 bootstrap/cache
 
 1) Configure Homestead:
 
-1.1) Open the Homestead config file: <br> `homestead edit`
+1.1) Open the Homestead config file: 
+
+```shell
+homestead edit
+```
 	
 1.2) Map the `api.mega.pro` domain to the project public directory - Example: 
 
-	```yaml
+```yaml
 	sites:
 		- map: api.mega.pro
 	  	  to: /{full-path-to}/mega-pro/server/public
-	```
+```
+
 1.3) You can also map other domains like `mega.pro` and `admin.mega.pro` to the user web apps:
 
-	```yaml
+```yaml
 		- map: mega.pro
 	  	  to: /{full-path-to}/mega-pro/clients/web/user
 		- map: admin.mega.pro
 	  	  to: /{full-path-to}/mega-pro/clients/web/admin
-	```
+```
 
 
 2) Add the domain to the Hosts file:
 
-2.1) Open the Hosts file: <br> `sudo nano /etc/hosts`
+2.1) Open the Hosts file `/etc/hosts`.
    
 2.2) Map the domains to the Vagrant IP Address: 
    
-   	```bash
+```text
 	192.168.10.10   mega.pro
 	192.168.10.10   api.mega.pro
 	192.168.10.10   admin.mega.pro
-	```
+```
    
 2.3) Run the Virtual Machine:
 
@@ -131,11 +136,11 @@ sudo chmod -R 777 storage && sudo chmod -R 777 bootstrap/cache
 **C) Testing:**
    
 1) Open your browser and visit the api domain : ) 
-<br> 
+ 
 `http://api.mega.pro`
 
 2) To run the tests you can always run 
-<br> 
+
 `phpunit`
 
 
