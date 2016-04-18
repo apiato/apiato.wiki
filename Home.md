@@ -46,8 +46,9 @@ You MUST read it's little cute [Documentation](https://github.com/Mahmoudz/Frees
 
 **A) Application Setup:**
 
+   0. Clone the project: <br> `git clone https://github.com/Mahmoudz/Hello-API.git`
    1. Install the PHP packages dependencies: <br> `composer install`
-   2. Publish the Migration files from the Modules using their Service Providers: <br> `php artisan vendor:publish --provider="Mega\Modules\User\Providers\UserServiceProvider"`
+   2. Publish the Migration files from the Modules using their Service Providers: <br> `php artisan vendor:publish --provider="Mega\Services\Core\Framework\Providers\MasterServiceProvider`
    3. Migrate the database: <br> `php artisan migrate`
    5. Provide some permissions (if you havn't already): <br> `sudo chmod -R 777 storage && sudo chmod -R 777 bootstrap/cache`
    7. Done! *The project is now ready for hosting* : )
