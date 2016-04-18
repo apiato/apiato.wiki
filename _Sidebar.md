@@ -1,6 +1,8 @@
 **Intro**
 
-* [Home Page](Home)
+* [Home Page](Home#introduction)
+* [Requirements](Home#requirements)
+* [Installation](Home#installation)
 * [Development Workflow](Development-Workflow)
 * [Folders Structure](Folders-Structure)
 
