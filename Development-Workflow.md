@@ -7,7 +7,7 @@
 
 ###Write API Documentation
 
-1. Get a copy of the `MEGA PRO` Starter.
+1. Get a copy of the `Hello API` Starter.
 
 1. Write your Endpoints as comments in the `Routes` file *(to be implemented 1 by 1 during the development*).
 

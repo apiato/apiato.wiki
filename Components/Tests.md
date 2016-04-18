@@ -1,0 +1,106 @@
+<a name="Tests"></a>
+###Tests
+
+
+The two most essential `Tests` types in this architecture are the Unit Tests and the Functional Tests. *(Additional `Tests` types are Integration Tests and Acceptance Tests).*
+
+`Modules` CAN be covered by Functional `Tests`, (Example testing the `Routes` are doing what's expected from them).
+
+`Services` CAN be covered by Unit `Tests`.
+
+
+####Code sample:
+
+Functional `Test` Class:
+
+```php
+namespace Mega\Modules\User\Tests\Api;
+
+use Illuminate\Foundation\Testing\DatabaseMigrations;
+use Mega\Services\Core\Test\Abstracts\TestCase;
+
+class LoginEndpointTest extends TestCase
+{
+    use DatabaseMigrations;
+
+    private $endpoint = '/login';
+
+    public function testLoginExistingUser_()
+    {
+        $name = 'Mega';
+        $email = 'mega@mail.dev';
+        $password = 'secret';
+
+        $userDetails = [
+            'name'     => $name,
+            'email'    => $email,
+            'password' => $password,
+        ];
+
+        // get the logged in user (create one if no one is logged in)
+        $this->registerAndLoginTestingUser($userDetails);
+
+        $data = [
+            'email'    => $email,
+            'password' => $password,
+        ];
+
+        // send the HTTP request
+        $response = $this->apiCall($this->endpoint, 'post', $data, false);
+
+        // assert response status is correct
+        $this->assertEquals($response->getStatusCode(), '200');
+
+        $this->assertResponseContainKeyValue([
+            'email' => $email,
+            'name'  => $name
+        ], $response);
+
+        $this->assertResponseContainKeys(['id', 'token'], $response);
+    }
+...
+```
+
+
+
+
+
+
+####Knowledge Base:
+
+#####Testing Helper Functions:
+
+*All your test Classes have access to these functions*
+
+```php
+apiCall($endpoint, $verb = 'get', $data = [], $protected = true, $header = [])
+```
+```php
+assertValidationErrorContain($response, array $messages)
+```
+```php
+getLoggedInTestingUser()
+```
+```php
+getLoggedInTestingUserToken()
+```
+```php
+registerAndLoginTestingUser($userDetails = null)
+```
+```php
+assertResponseContainKeys($keys, $response)
+```
+```php
+assertResponseContainValues($values, $response)
+```
+```php
+assertResponseContainKeyValue($data, $response)
+```
+```php
+ddj($json)
+```
+```php
+migrateTheDatabase()
+```
+
+To edit these functions go to `server/src/Services/Core/Test/Traits/TestingTrait.php`.

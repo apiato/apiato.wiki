@@ -1,4 +1,4 @@
-Users often need to control the data request, thus the MEGA API support out of the box the most useful parameters.
+Users often need to control the data request, thus the Hello API support out of the box the most useful parameters.
 
 
 ### Parameters
@@ -69,7 +69,7 @@ using `include` with comma `,` separator:
 ```
 include=tags,user
 ```
-
+For this to work the `Transformer` should have the relationships defined on it. *Check the Transformer Page.*
 
 ####Caching:
 By default the API has caching enableded if you want to skip the cahe and perform a query you can use this parameter:

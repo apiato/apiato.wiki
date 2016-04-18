@@ -2,7 +2,7 @@ Generate an API Documenation from the DocBlock in the Routes files.
 
 ### Requirement
 
-MEGA API is using the [Api Doc Js](http://apidocjs.com/) tool, to read the PHP DocBlock and generate an HTML Documentation. 
+`Hello API` is using the [Api Doc Js](http://apidocjs.com/) tool, to read the PHP DocBlock and generate Helloan HTML Documentation. 
 
 *(so make sure you have [ApiDocJs](http://apidocjs.com/#install) installed first).*
 
@@ -35,10 +35,10 @@ Edit the `apidoc.json` file on the root of your project.
 
 ```json
 {
-  "name": "MEGA API",
+  "name": "Hello API",
   "version": "1.0.0",
-  "description": "MEGA API Description",
-  "title": "MEGA PRO TITLE",
+  "description": "Hello API Description",
+  "title": "Hello API TITLE",
   "url" : "https://api.mega.pro"
 }
 ```
