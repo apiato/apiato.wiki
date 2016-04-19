@@ -100,7 +100,7 @@ assertResponseContainKeyValue($data, $response)
 ddj($json)
 ```
 ```php
-migrateTheDatabase()
+migrateDatabase()
 ```
 
 To edit these functions go to `server/src/Services/Core/Test/Traits/TestingTrait.php`.

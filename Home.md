@@ -76,6 +76,8 @@ sudo chmod -R 777 storage && sudo chmod -R 777 bootstrap/cache
 cp .env.example .env
 ```
 
+*Check all the variables and edit whatever you want.*
+
 6) Generate some random keys `APP_KEY` and `JWT_SECRET`.
 
 ```shell
