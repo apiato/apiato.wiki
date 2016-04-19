@@ -3,14 +3,17 @@
 * [Home Page](Home#introduction)
 * [Requirements](Home#requirements)
 * [Installation](Home#installation)
+
+**General**
+
 * [Development Workflow](Development-Workflow)
 * [Folders Structure](Folders-Structure)
 
 **API**
 
 * [Request & Response](API-Request-and-Response)
-* [Documentation Generator](API-Doc-Generator)
 * [Supported Parameters](API-Parameters)
+* [Documentation Generator](API-Doc-Generator)
 
 **Components**
 
