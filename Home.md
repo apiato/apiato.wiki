@@ -1,3 +1,35 @@
+* Intro
+	* [Introduction](#introduction)
+	* [Requirements](#requirements)
+	* [Installation](#installation)
+* General
+	* [Development Workflow](Development-Workflow)
+	* [Folders Structure](Folders-Structure)
+* API
+	* [Request & Response](API-Request-and-Response)
+	* [Supported Parameters](API-Parameters)
+	* [Documentation Generator](API-Doc-Generator)
+* Components
+	* [Routes](Routes)
+	* [Controllers](Controllers)
+	* [Models](Models)
+	* [Tasks](Tasks)
+	* [Service Providers](Service-Providers)
+	* [Requests](Requests)
+	* [Response Transformers](Response-Transformers)
+	* [Repositories](Repositories)
+	* [Database Criterias](Database-Criterias)
+	* [Database Migrations](Database-Migrations)
+	* [Execptions](Execptions)
+	* [Tests](Tests)
+	* [Models Factory](Models-Factory)
+* Other
+	* [Miscellaneous](Miscellaneous)
+
+
+
+
+<a name="introduction"></a>
 ###Introduction
 
 `Hello API` is built to be customized by you.
@@ -25,14 +57,14 @@ On the root directory you will find 2 folders `server` and `clients`.
 </pre>
 
 
-The Server Side Code, is architected using a super easy yet powerful Software Architecture called the **[Freestyle Architecture](https://github.com/Mahmoudz/Freestyle-Architecture)**.
+The Server Side Code, is architected using a super easy yet powerful Software Architecture called the **Freestyle Architecture**.
 
-You MUST read it's little cute [Documentation](https://github.com/Mahmoudz/Freestyle-Architecture) to be able to understand how the code is structured.
-
-
+You MUST read it's little cute [Documentation](https://github.com/Mahmoudz/Freestyle-Architecture) to be able to easily understand how the code is structured.
 
 
-<a name="Requirements"></a>
+
+
+<a name="requirements"></a>
 ## Requirements
 
 1. [Composer](https://getcomposer.org/download/) (for PHP Packages)
@@ -41,7 +73,7 @@ You MUST read it's little cute [Documentation](https://github.com/Mahmoudz/Frees
 
 
 
-<a name="Installation"></a>
+<a name="installation"></a>
 ## Installation
 
 **A) Application Setup:**
