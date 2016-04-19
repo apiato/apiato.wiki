@@ -49,34 +49,46 @@ You MUST read it's little cute [Documentation](https://github.com/Mahmoudz/Frees
 1) Clone the project:
  
  ```shell
- git clone https://github.com/Mahmoudz/Hello-API.git
+git clone https://github.com/Mahmoudz/Hello-API.git
  ```
 
-2) Install the PHP packages dependencies: 
+2) Open your Terminal and navigate to the `server` directory:
+
+```shell
+cd Hello-API/server
+```
+
+3) Install the PHP dependency packages: 
 
 ```shell
 composer install
 ```
 
-3) Publish the Migration files from the Modules using their Service Providers: 
-
-```shell
-php artisan vendor:publish --provider="Mega\Services\Core\Framework\Providers\MasterServiceProvider
-```
-
-4) Migrate the database: 
-
-```shell
-php artisan migrate
-```
-
-5) Provide some permissions (if you havn't already):
+4) Provide some Laravel permissions:
 
 ```shell
 sudo chmod -R 777 storage && sudo chmod -R 777 bootstrap/cache
 ```
 
-6) Rename `.env.example` to `.env` and replace the default `APP_KEY` and `JWT_SECRET`.
+5) Create `.env` file and copy the content of `.env.example` inside it.
+
+```shell
+cp .env.example .env
+```
+
+6) Generate some random keys `APP_KEY` and `JWT_SECRET`.
+
+```shell
+php artisan key:generate && php artisan jwt:generate
+```
+
+**Note:** make sure the `JWT_SECRET` is set in the `.env` file. If it still having the default value `xXxXx` then you have to place it manually.
+
+6) Migrate the database: 
+
+```shell
+php artisan migrate
+```
 
 7) Done! *The project is now yours and is ready for hosting* : )
 
@@ -84,7 +96,7 @@ sudo chmod -R 777 storage && sudo chmod -R 777 bootstrap/cache
 
 **B) Hosting Setup:**
 
-*I'll use `Homestead` on development.*
+*I'll use `Homestead` on development, with the local domain `mega.pro`.*
 
 
 1) Configure Homestead:
@@ -100,16 +112,16 @@ homestead edit
 ```yaml
 	sites:
 		- map: api.mega.pro
-	  	  to: /{full-path-to}/mega-pro/server/public
+	  	  to: /{full-path-to}/Hello-API/server/public
 ```
 
 1.3) You can also map other domains like `mega.pro` and `admin.mega.pro` to the user web apps:
 
 ```yaml
 		- map: mega.pro
-	  	  to: /{full-path-to}/mega-pro/clients/web/user
+	  	  to: /{full-path-to}/Hello-API/clients/web/user
 		- map: admin.mega.pro
-	  	  to: /{full-path-to}/mega-pro/clients/web/admin
+	  	  to: /{full-path-to}/Hello-API/clients/web/admin
 ```
 
 
@@ -137,11 +149,15 @@ homestead edit
    
 1) Open your browser and visit the api domain : ) 
  
-`http://api.mega.pro`
+```text
+http://api.mega.pro
+```
 
 2) To run the tests you can always run 
 
-`phpunit`
+```shell
+phpunit
+```
 
 
 
