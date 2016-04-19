@@ -110,18 +110,18 @@ homestead edit
 1.2) Map the `api.mega.pro` domain to the project public directory - Example: 
 
 ```yaml
-	sites:
-		- map: api.mega.pro
-	  	  to: /{full-path-to}/Hello-API/server/public
+sites:
+	- map: api.mega.pro
+  	  to: /{full-path-to}/Hello-API/server/public
 ```
 
 1.3) You can also map other domains like `mega.pro` and `admin.mega.pro` to the user web apps:
 
 ```yaml
-		- map: mega.pro
-	  	  to: /{full-path-to}/Hello-API/clients/web/user
-		- map: admin.mega.pro
-	  	  to: /{full-path-to}/Hello-API/clients/web/admin
+	- map: mega.pro
+  	  to: /{full-path-to}/Hello-API/clients/web/user
+	- map: admin.mega.pro
+  	  to: /{full-path-to}/Hello-API/clients/web/admin
 ```
 
 
@@ -132,16 +132,16 @@ homestead edit
 2.2) Map the domains to the Vagrant IP Address: 
    
 ```text
-	192.168.10.10   mega.pro
-	192.168.10.10   api.mega.pro
-	192.168.10.10   admin.mega.pro
+192.168.10.10   mega.pro
+192.168.10.10   api.mega.pro
+192.168.10.10   admin.mega.pro
 ```
    
 2.3) Run the Virtual Machine:
 
- ```shell
- homestead up --provision
- ```
+```shell
+homestead up --provision
+```
 
 <br>
 
