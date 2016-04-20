@@ -150,13 +150,57 @@ homestead up --provision
 
 **C) Testing:**
    
-1) Open your browser and visit the api domain : ) 
+1) Open your browser and visit the api domain
  
 ```text
 http://api.mega.pro
 ```
 
-2) To run the tests you can always run 
+2) Make some HTTP calls to the API now
+
+*To make the calls you can use [Postman](https://www.getpostman.com/), [HTTPIE](https://github.com/jkbrzt/httpie) or any other tool you prefer.*
+
+Let's test the (user registration) endpoint `http://api.mega.pro/register ` with **cURL**:
+
+```
+curl -X POST -H "Accept: application/json" -F "email=test@something.com" -F "password=secret#pass" -F "name=John Doe" "http://api.mega.pro/register"
+```
+
+You should get response like this:
+
+```json
+Content-Type → application/json
+Date → Wed, 20 Apr 2019 99:99:99 GMT
+ETag → "aa07f48670db7b335c7216034eb94cf0"
+Server → nginx/1.8.0
+Transfer-Encoding → chunked
+Vary → Origin
+X-RateLimit-Limit → 100
+X-RateLimit-Remaining → 99
+X-RateLimit-Reset → 1461179200
+
+{
+  "data": {
+    "id": 1,
+    "name": "John Doe",
+    "email": "test@something.com",
+    "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjEwLCJpc3MiOiJodHRwOlwvXC9hcGkubWVnYS5wcm9cL3JlZ2lzdGVyIiwiaWF0IjoxNDYxMTc5MTQ4LCJleHAiOjE0NjM4MDcxNDgsIm5iZiI6MTQ2MTE3OTE0OCwianRpIjoiNzQ4YTlkOTY5NjkyNTQyZGNlNzRlYWE0OWM0ZjBhMTYifQ.gJQSuMuKY64t1XQN9gAkn_nmxMuyN0etvSdBN5-CJBw",
+    "created_at": {
+      "date": "2019-99-99 99:99:99.000000",
+      "timezone_type": 3,
+      "timezone": "UTC"
+    },
+    "updated_at": {
+      "date": "2019-99-99 99:99:99.000000",
+      "timezone_type": 3,
+      "timezone": "UTC"
+    }
+  }
+}
+```
+
+
+3) To run the automated tests you can always type:
 
 ```shell
 phpunit
