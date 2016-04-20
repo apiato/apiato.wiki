@@ -1,4 +1,6 @@
-###Enable Query Debugging
+
+
+### Enable Query Debugging
 
 From the `server/.env` set `DEBUG_DATABASE_QUERIES=true`. 
 
