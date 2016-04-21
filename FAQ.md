@@ -24,3 +24,9 @@ The `debugDatabaseQueries` function is defined in the `server/src/Services/Core/
 
 
 <br>
+### How to enable Query Caching?
+
+Bu default this feature is turned off.
+
+To turn it on, go to the `.env` file and set `ELOQUENT_QUERY_CACHE=true`. The query result will be cleared on `create`, `update` and `delete`. However all these configurations can be changed from `server/config/repository.php`.
+

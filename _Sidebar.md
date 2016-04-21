@@ -5,7 +5,7 @@
 * General
 	* [Folders Structure](Folders-Structure)
 	* [Development Workflow](Development-Workflow)
-	* [FAQ](FAQ)
+	* [Frequently Asked Questions (FAQ)](FAQ)
 * API
 	* [Request & Response](API-Request-and-Response)
 	* [Supported Parameters](API-Parameters)
