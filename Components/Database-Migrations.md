@@ -21,9 +21,11 @@ class CreateUsersTable extends Migration
     {
         Schema::create('users', function (Blueprint $table) {
             $table->increments('id');
+            
             $table->string('name');
             $table->string('email')->unique();
             $table->string('password');
+            
             $table->rememberToken();
             $table->timestamps();
             $table->softDeletes();
@@ -44,12 +46,14 @@ class CreateUsersTable extends Migration
 ####Notes:
 
 
-Migrations should be created in `server/src/Services/Core/Framework/Migrations/`. Then using the Master `Service Provider` they will be published to the Framework migrations directory.
+Migrations should be created in the Modue `Migrations/MySQL` folder (`src/Modules/User/Migrations/MySQL`). 
 
-So before you are able to call that migration (`php artisan migrate`) run this command:
+Then using the Module `Service Provider` they will be published to the Framework migrations directory.
+
+So before you are able to call that migration (`php artisan migrate`) publish the Module Migrations (this example will publish the `User` Module Migrations):
 
 ```shell
-php artisan vendor:publish --provider="Mega\Services\Core\Framework\Providers\MasterServiceProvider"
+php artisan vendor:publish --provider="Mega\Modules\User\Providers\UserServiceProvider"
 ```
 
 
