@@ -46,7 +46,7 @@ class UpdateUserRequest extends Request
 }
 
 ```
-Usage:
+Usage from `Controller`:
 
 ```php
 public function handle(UpdateUserRequest $updateUserRequest)

@@ -17,6 +17,7 @@
 	* [Tasks](Tasks)
 	* [Service Providers](Service-Providers)
 	* [Requests](Requests)
+	* [Policies](Policies)
 	* [Response Transformers](Response-Transformers)
 	* [Repositories](Repositories)
 	* [Database Criterias](Database-Criterias)
@@ -24,3 +25,4 @@
 	* [Execptions](Execptions)
 	* [Tests](Tests)
 	* [Models Factory](Models-Factory)
+	* [Database Seeders](Database-Seeders)
