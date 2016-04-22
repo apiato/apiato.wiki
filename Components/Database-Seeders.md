@@ -57,15 +57,15 @@ Every Seeder from any Module or Service must be registered in the `Mega\Services
 
 
 
-##Knowledge Base:
+###Knowledge Base:
 
 
-### Register a Seeder Class
+#### Register a Seeder Class
 
 Go to `Mega\Services\Core\Framework\Seeders\DatabaseSeeder` and add your Seeser class in the `$seeders` property.
 
 
-### Run the Seeders
+#### Run the Seeders
 
 After registering the seeders in `Mega\Services\Core\Framework\Seeders\DatabaseSeeder` run this command:
 

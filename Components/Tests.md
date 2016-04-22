@@ -71,9 +71,9 @@ All the `Tests` SHOULD extend from `Mega\Services\Core\Test\Abstracts\TestCase`.
 
 
 
-##Knowledge Base:
+###Knowledge Base:
 
-###Testing Helper Functions:
+####Testing Helper Functions:
 
 *All your test Classes have access to these functions*
 

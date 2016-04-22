@@ -93,22 +93,22 @@ Each `Routes` file SHOULD represent a version of your API (example: `server/src/
 
 
 
-##Knowledge Base:
+###Knowledge Base:
 
 
-###Add more route files (example adding a route file for the API v2):
+####Add more route files (example adding a route file for the API v2):
 
 Created your Route file first. Then go the Module Routes Service Provider (Example for a User Module would be: `src/Modules/User/Providers/RoutesServiceProvider.php`) and register your new Route file in the `map` function.
 
 
 
-###Protect an Endpoint:
+####Protect an Endpoint:
 
 To protect an Endpoint, add the the `api.auth` middleware to it.
 
 
 
-###Rate limiting:
+####Rate limiting:
 
 The API rate limiting middleware is applied to all the Module Endpoints by default, to remove it edit the Module `RoutesServiceProvider.php ` file.
 

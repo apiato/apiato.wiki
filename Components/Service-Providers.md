@@ -55,9 +55,9 @@ All the Routes Service Providers SHOULD extend from `Mega\Services\Core\Route\Pr
 
 
 
-##Knowledge Base:
+###Knowledge Base:
 
-###Register a service provider in the `MasterServiceProvider`
+####Register a service provider in the `MasterServiceProvider`
 add your provider to the `$serviceProviders` property, like this:
 
 ```php
