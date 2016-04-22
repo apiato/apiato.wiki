@@ -15,7 +15,7 @@ For more information about the `Service Providers` read [this](https://laravel.c
 
 ####Code sample:
 
-This sample belongs to the `User Module` at `(server/src/Modules/User/Providers/UserServiceProvider.php)`
+`Service Provider` Class (belongs to a `User Module`):
 
 ```php
 namespace Mega\Modules\User\Providers;
@@ -42,16 +42,22 @@ class UserServiceProvider extends ServiceProvider
 
 ####Notes:
 
-Every Module `Service Provider` must be registered inside the `MasterServiceProvider` `(src/Services/Core/Framework/Providers/MasterServiceProvider.php)`.
+A normal Module would have two service providers. A Route Service Provider (**RoutesServiceProvider**) and a Main Service Provider (**XxxxServiceProvider**) *"replace the Xxxx with the Module name. Example UserServiceProvider"*.
+
+The Route Service Provider (**RoutesServiceProvider**) MUST be registered in the Module Main Service Provider (**XxxxServiceProvider**).
+
+And the Module Main Service Provider (**XxxxServiceProvider**) MUST be registered in the (**MasterServiceProvider**) on `(src/Services/Core/Framework/Providers/MasterServiceProvider.php)`.
+
+Every Module Main `Service Provider` must be registered inside the **MasterServiceProvider** `(src/Services/Core/Framework/Providers/MasterServiceProvider.php)`.
+
+All the Routes Service Providers SHOULD extend from `Mega\Services\Core\Route\Providers\ApiRouteServiceProvider`. And all the Module Main Service Providers SHOULD extend from `Mega\Services\Core\Framework\Abstracts\ServiceProvider`.
 
 
 
 
+##Knowledge Base:
 
-
-####Knowledge Base:
-
-#####Register a service provider in the `MasterServiceProvider`
+###Register a service provider in the `MasterServiceProvider`
 add your provider to the `$serviceProviders` property, like this:
 
 ```php

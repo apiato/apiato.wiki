@@ -3,7 +3,7 @@
 
 ####Information:
 
-The two most essential `Tests` types in this architecture are the Unit Tests and the Functional Tests. *(Additional `Tests` types are Integration Tests and Acceptance Tests).*
+The two most essential `Tests` types in this architecture are the Unit Tests and the Functional Tests.
 
 `Modules` CAN be covered by Functional `Tests`, (Example testing the `Routes` are doing what's expected from them).
 
@@ -63,13 +63,17 @@ class LoginEndpointTest extends TestCase
 ```
 
 
+####Notes:
+
+All the `Tests` SHOULD extend from `Mega\Services\Core\Test\Abstracts\TestCase`.
+
+*(Additional `Tests` types are Integration Tests and Acceptance Tests).*
 
 
 
+##Knowledge Base:
 
-####Knowledge Base:
-
-#####Testing Helper Functions:
+###Testing Helper Functions:
 
 *All your test Classes have access to these functions*
 
