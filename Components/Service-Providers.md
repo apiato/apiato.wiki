@@ -1,6 +1,8 @@
 <a name="Service Providers"></a>
 ###Service Providers
 
+####Information:
+
 The `Service Providers` allows for registering *stuff* on the framework service container (IoC).
 
 Each `Module` has it's own `Service Providers`. 

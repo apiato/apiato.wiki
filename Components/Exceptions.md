@@ -1,6 +1,7 @@
 <a name="Exceptions"></a>
 ###Exceptions
 
+####Information:
 
 `Exceptions` are classes to be thrown in case of errors.
 <br>
@@ -8,6 +9,8 @@
 
 
 ####Code sample:
+
+`Exception` Class:
 
 ```php
 namespace Mega\Modules\User\Exceptions;
@@ -23,20 +26,20 @@ class AccountFailedException extends ApiException
 }
 ```
 
-Usage:
+Usage from anywhere:
 
 ```php
 throw new AccountFailedException();
 ```
 
 
-**Log for Debugging:**
+Usage with **Log** for Debugging:
 
 ```php
 throw (new AccountFailedException())->debug($e); // debug() accepts string or \Exception instance
 ```
 
-**Override the default `message`:**
+Usage and overriding the default `message`:
 
 ```php
 throw new AccountFailedException('I am the message to be displayed for the user');

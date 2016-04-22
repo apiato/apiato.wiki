@@ -1,11 +1,16 @@
 <a name="Models-Factory"></a>
 ###Models Factory
 
+####Information:
+
 `Models factories` are used to generate some fake data with the help of Faker to be used while testing.
 
 For more information about the `Models factories ` read [this](https://laravel.com/docs/master/testing#model-factories).
 
 ####Code sample:
+
+Factory Generaotr for a User:
+
 ```php
 $factory->define(Mega\Modules\User\Models\User::class, function (Faker\Generator $faker) {
     return [
@@ -17,13 +22,13 @@ $factory->define(Mega\Modules\User\Models\User::class, function (Faker\Generator
 ...
 ```
 
-Usage:
+Usage from `Test` or anywhere else:
 
 ```php
 $accounts = factory(Account::class, 3)->create();
 ```
 
-**With Relationships:**
+Usage with relationships:
 
 ```php
 $factory->define(Mega\Modules\Account\Models\Account::class, function (Faker\Generator $faker) {
@@ -38,7 +43,7 @@ $factory->define(Mega\Modules\Account\Models\Account::class, function (Faker\Gen
 });
 ```
 
-**Overriding some values:**
+Usage while overriding some values:
 
 ```php
 $accounts = factory(Account::class, 3)->create()->each(function ($account) use ($user) {

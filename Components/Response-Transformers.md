@@ -1,6 +1,8 @@
 <a name="Response-Transformers"></a>
 ###Response Transformers
 
+####Information:
+
 `Transformers` are responsible for taking an instance of a `Model` or a collection of `Models` or instance of Paginator and converting it to a formatted Array that is easy to be *Serialized*.
 
 For more information about the `Transformers` read [this](http://fractal.thephpleague.com/transformers/).

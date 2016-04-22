@@ -1,6 +1,7 @@
 <a name="Tests"></a>
 ###Tests
 
+####Information:
 
 The two most essential `Tests` types in this architecture are the Unit Tests and the Functional Tests. *(Additional `Tests` types are Integration Tests and Acceptance Tests).*
 

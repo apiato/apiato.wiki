@@ -1,11 +1,16 @@
 <a name="Database Criterias"></a>
 ###Database Criterias
 
+####Information:
+
 `Criterias` are used to apply query condition when retrieving data from the database through a `Repository`.
 
 For more information about the `Criteria` read [this](https://github.com/andersao/l5-repository#create-a-criteria).
 
+
 ####Code sample:
+
+`Criteria` Class:
 
 ```php
 namespace Mega\Services\Core\Repository\Criterias\Eloquent;
@@ -23,7 +28,7 @@ class OrderByCreationDateDescendingCriteria extends Criteria
 
 ```
 
-Usage:
+Usage from `Task`:
 
 ```php
     public function run()
@@ -36,16 +41,10 @@ Usage:
     }
 ```
 
-`Criteria` can only be used from a `Task`.
-
-
 <br>
 
-**Passing Data to Criteria:**
 
-Passing data to `Criteria` from `Task`. (You should not add any code in the criteria, the data will be passed from the `Task`)
-
-A `Citeria` that accepts data:
+`Criteria` Class that accepts data:
 
 ```php
 namespace Mega\Services\Core\Repository\Criterias\Eloquent;
@@ -70,7 +69,8 @@ class ThisUserCriteria extends Criteria
 }
 
 ```
-Usage:
+
+Passing data from `Task` to `Criteria`:
 
 ```php
     public function run($user)
@@ -85,8 +85,10 @@ Usage:
 
 ####Notes:
 
+`Criteria` SHOULD only be used from a `Task`.
+
 Every `Criteria` must have an `apply` function.
 
-`Criterias` can be created on `src/Services/Core/Repository/Criterias/Eloquent` to be used accross the application, or can be created on each `Module` if it's `Module` specific.
+A `Criteria` MUST not contain any extra code, if it needs data, the data SHOULD be passed to it from the `Task`. It SHOULD not call any `Task` for data.
 
-For more information about the `Criteria` read [this](https://github.com/andersao/l5-repository#create-a-criteria).
+There are `Criterias` specific to a `Module` and `Criterias` general that can be used across multiple `Modules`. The specific `Criterias` SHOULD be created inside the `Module` while the general `Criterias` SHOULD be created in `src/Services/Core/Repository/Criterias/Eloquent`.
