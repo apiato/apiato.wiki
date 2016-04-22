@@ -1,10 +1,27 @@
 <a name="Tasks"></a>
 ###Tasks
 
-[WIKI](https://github.com/Mahmoudz/Freestyle-Architecture#Tasks)
+####Information:
+
+`Tasks` are responsible of performing whatever the end user need (Create, Update, Query,...).
+
+Each `Task` has single responsibility and is to handle specific Job.
+
+`Modules` SHOULD have `Tasks` per functionality (each functionality should be wrapped in a `Task`).
+
+The `Task` can do anything inside it's `Module` (use anything internally), and can use external `Services`.
+
+A `Task` can receive and return `Data`. (`Tasks` SHOULD not return a response, the `Controller` job is to return a response).
+
+The `Tasks` concept is pretty much similar to the `Commands` concept in a Command-Oriented Architecture.
+
+For more info visit this [link](https://github.com/Mahmoudz/Freestyle-Architecture#Tasks).
+
+
 
 ####Code sample:
 
+`Task` Class, performing some job in the run function:
 
 ```php
 namespace Mega\Modules\User\Tasks;
@@ -52,8 +69,7 @@ class CreateUserTask extends Task
 }
 ```
 
-Command usage:
-
+`Task` usage from a `Controller`:
 
 ```php
 // create and login (true parameter) the new user
@@ -66,5 +82,7 @@ $user = $createUserTask->run(
 ```
 
 ####Notes:
+
+A `Task` class has one function `run` and can only be called from `Controllers`.
 
 `Tasks` SHOULD only be called from `Controllers`.

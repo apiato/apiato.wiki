@@ -1,9 +1,26 @@
 <a name="Controllers"></a>
 ###Controllers
 
-[WIKI](https://github.com/Mahmoudz/Freestyle-Architecture#Controllers)
+####Information:
+
+`Controllers` are the same as in MVC, but their responsibilities are different.
+
+A `Controller` has three main roles:
+
+1. reading the request data (user input)
+2. running one or multiple `Tasks` (and passing data to them) 
+3. building a Response (could be built from the data returned by the `Task`)
+
+`Controllers` SHOULD not have any form of business logic. (It SHOULD run a `Task` to perform a business logic).
+
+For more info visit this [link](https://github.com/Mahmoudz/Freestyle-Architecture#Controllers).
+
+
+
 
 ####Code sample:
+
+`Controller` Class:
 
 ```php
 namespace Mega\Modules\User\Controllers\Api;
@@ -36,6 +53,15 @@ $router->post('login', [
 
 ####Notes:
 
-Each `Controller` MUST have a `handle` function inside it.
+Each `Controller` can only respond to a single `Endpoint`. 
 
-A `Controller` can only be called from an Endpoint in a `Route` file.
+Every `Controller` SHOULD have a single function `handle`.
+
+`Controllers` SHOULD only be called from an Endpoint in a `Route` file.
+
+`Controllers` can be for **Web** or for **API**. 
+
+**Web** `Controllers` SHOULD extend from `Mega\Services\Core\Controller\Abstracts\WebController`.
+
+
+**Api** `Controllers` SHOULD extend from `Mega\Services\Core\Controller\Abstracts\ApiController`.
