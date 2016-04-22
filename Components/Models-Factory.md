@@ -55,5 +55,13 @@ $accounts = factory(Account::class, 3)->create()->each(function ($account) use (
 
 
 ####Notes:
-All the factories should be defined in this file `src/Services/Core/Framework/ModelsFactory/ModelsFactory.php`. NOT in the default Laravel location.
+All the factories should be defined in this file `server/src/Services/Core/ModelsFactory/ModelsFactory.php`. NOT in the default Laravel path.
+
+
+
+###Knowledge Base:
+
+####Change the Models Factory path
+
+Go to the `server/src/Services/Core/Providers/Traits/MasterServiceProviderTrait.php` and update the `changeTheDefaultDatabaseModelsFactoriesPath` function.
 

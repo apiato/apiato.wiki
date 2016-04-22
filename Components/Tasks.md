@@ -24,8 +24,6 @@ For more info visit this [link](https://github.com/Mahmoudz/Freestyle-Architectu
 `Task` Class, performing some job in the run function:
 
 ```php
-namespace Mega\Modules\User\Tasks;
-
 use Exception;
 use Illuminate\Support\Facades\Hash;
 use Mega\Services\Core\Task\Abstracts\Task;

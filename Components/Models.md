@@ -14,8 +14,6 @@ For more info visit this [link](https://github.com/Mahmoudz/Freestyle-Architectu
 `Model` Class:
 
 ```php
-namespace Mega\Modules\Tag\Models;
-
 use Mega\Services\Core\Model\Abstracts\Model;
 
 class Tag extends Model

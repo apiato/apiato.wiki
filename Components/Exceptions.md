@@ -13,8 +13,6 @@
 `Exception` Class:
 
 ```php
-namespace Mega\Modules\User\Exceptions;
-
 use Mega\Services\Core\Exception\Abstracts\ApiException;
 use Symfony\Component\HttpFoundation\Response;
 

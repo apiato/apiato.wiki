@@ -23,8 +23,6 @@ For more info visit this [link](https://github.com/Mahmoudz/Freestyle-Architectu
 `Controller` Class:
 
 ```php
-namespace Mega\Modules\User\Controllers\Api;
-
 use Mega\Services\Core\Controller\Abstracts\ApiController;
 use Mega\Modules\User\Requests\LoginRequest;
 use Mega\Modules\User\Tasks\LoginTask;

@@ -15,8 +15,6 @@ The two most essential `Tests` types in this architecture are the Unit Tests and
 Functional `Test` Class:
 
 ```php
-namespace Mega\Modules\User\Tests\Api;
-
 use Illuminate\Foundation\Testing\DatabaseMigrations;
 use Mega\Services\Core\Test\Abstracts\TestCase;
 

@@ -15,8 +15,6 @@ The `Repository` is used to separate the logic that retrieves the data and maps 
 `Repository` Class:
 
 ```php
-namespace Mega\Modules\User\Repositories\Eloquent;
-
 use Mega\Services\Core\Repository\Abstracts\Repository;
 use Mega\Modules\User\Contracts\UserRepositoryInterface;
 use Mega\Modules\User\Models\User;

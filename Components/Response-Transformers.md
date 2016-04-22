@@ -13,8 +13,6 @@ For more information about the `Transformers` read [this](http://fractal.thephpl
 `Transformer` Class:
 
 ```php
-namespace Mega\Modules\User\Transformers;
-
 use Mega\Services\Core\Transformer\Abstracts\Transformer;
 use Mega\Modules\User\Models\User;
 

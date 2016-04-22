@@ -13,8 +13,6 @@ For more information about the `Criteria` read [this](https://github.com/andersa
 `Criteria` Class:
 
 ```php
-namespace Mega\Services\Core\Repository\Criterias\Eloquent;
-
 use Mega\Services\Core\Repository\Abstracts\Criteria;
 use Prettus\Repository\Contracts\RepositoryInterface as PrettusRepositoryInterface;
 
