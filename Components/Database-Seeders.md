@@ -70,13 +70,13 @@ Go to `Mega\Services\Core\Seeders\DatabaseSeeder` and add your Seeser class in t
 After registering the seeders in `Mega\Services\Core\Seeders\DatabaseSeeder` run this command:
 
 ```shell
-php artisan db:seed --class="Mega\Services\Core\Seeders\DatabaseSeeder”
+php artisan db:seed --class="Mega\Services\Core\Seeders\DatabaseSeeder"
 ```
 
 To run Specific Seeder class you can specific it's class in the parameter as follow:
 
 ```shell
-php artisan db:seed --class="your\single\seeder\goes-here”
+php artisan db:seed --class="your\single\seeder\goes-here"
 ```
 
 

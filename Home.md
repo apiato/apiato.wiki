@@ -93,7 +93,13 @@ php artisan key:generate && php artisan jwt:generate
 php artisan migrate
 ```
 
-7) Done! *The project is now yours and is ready for hosting* : )
+7) Seed the database: 
+
+```shell
+php artisan db:seed --class="Mega\Services\Core\Seeders\DatabaseSeeder"
+```
+
+8) Done! *The project is now yours and is ready for hosting* : )
 
 <br>
 
