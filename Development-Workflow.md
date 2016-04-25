@@ -69,22 +69,6 @@
 1. Check all the files in the `server/config`.
 
 
-###Framework Upgrade (Unnecessary)
-
-1. Add the Composer requirements and install them.
-
-1. Let `composer.json` autoload the `/src` directory (using `psr-4`).
-
-1. Publish the config files and edit them (link the files to the .env file).
-
-1. Register the Master `Service Provider` `Services/Core/Framework/Providers/MasterServiceProvider.php` in the Framework.
-
-1. Move the middlewears of the `app/Http/Kernel.php`.
-
-1. `app/Exceptions/Handler.php`
-
-
-
 
 
 
