@@ -87,7 +87,17 @@ php artisan key:generate && php artisan jwt:generate
 
 **Note:** make sure the `JWT_SECRET` is set in the `.env` file. If it still having the default value `xXxXx` then you have to place it manually.
 
-6) Migrate the database: 
+6) Migrate the Database: 
+
+a. To migrate the Database you must first publish the migration files from the Modules to the framework migrations directory. 
+
+Publishing `User` Module Migrations:
+
+```php
+php artisan vendor:publish --provider="Mega\Modules\User\Providers\UserServiceProvider"
+```
+
+b. Now you can run the migration artisan command:
 
 ```shell
 php artisan migrate
