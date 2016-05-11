@@ -111,11 +111,14 @@ php artisan db:seed --class="Mega\Services\Core\Seeders\DatabaseSeeder"
 
 8) Done! *The project is now yours and is ready for hosting* : )
 
+
+>If you have any error or you are facing any problem, please do open an [Issue](https://github.com/Mahmoudz/Hello-API/issues) so we can help you.
+
 <br>
 
 **B) Hosting Setup:**
 
-*I'll use `Homestead` on development, with the local domain `mega.pro`.*
+*I'll show you, how to use Laravel [Homestead](https://laravel.com/docs/master/homestead) on development, (with the local domain `mega.pro`). <br> However if you prefer you can use [LaraDock](https://github.com/LaraDock/laradock) it's a much better and faster alternative to Homestead.*
 
 
 1) Configure Homestead:
