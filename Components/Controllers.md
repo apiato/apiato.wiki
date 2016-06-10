@@ -23,7 +23,7 @@ For more info visit this [link](https://github.com/Mahmoudz/Freestyle-Architectu
 `Controller` Class:
 
 ```php
-use Hello\Services\Core\Controller\Abstracts\ApiController;
+use Hello\Modules\Core\Controller\Abstracts\ApiController;
 use Hello\Modules\User\Requests\LoginRequest;
 use Hello\Modules\User\Tasks\LoginTask;
 use Hello\Modules\User\Transformers\UserTransformer;
@@ -59,7 +59,7 @@ Every `Controller` SHOULD have a single function `handle`.
 
 `Controllers` can be for **Web** or for **API**. 
 
-**Web** `Controllers` SHOULD extend from `Hello\Services\Core\Controller\Abstracts\WebController`.
+**Web** `Controllers` SHOULD extend from `Hello\Modules\Core\Controller\Abstracts\WebController`.
 
 
-**Api** `Controllers` SHOULD extend from `Hello\Services\Core\Controller\Abstracts\ApiController`.
+**Api** `Controllers` SHOULD extend from `Hello\Modules\Core\Controller\Abstracts\ApiController`.

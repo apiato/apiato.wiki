@@ -15,7 +15,7 @@ The `Repository` is used to separate the logic that retrieves the data and maps 
 `Repository` Class:
 
 ```php
-use Hello\Services\Core\Repository\Abstracts\Repository;
+use Hello\Modules\Core\Repository\Abstracts\Repository;
 use Hello\Modules\User\Contracts\UserRepositoryInterface;
 use Hello\Modules\User\Models\User;
 
@@ -45,9 +45,9 @@ Every `Model` SHOULD have a `Repository`.
 
 MUST not directly access a `Model` to perform any query. Instead this SHOULD be done through a Repository.
 
-All `Repositories` SHOULD extend from `Hello\Services\Core\Repository\Abstracts\Repository`.
+All `Repositories` SHOULD extend from `Hello\Modules\Core\Repository\Abstracts\Repository`.
 
-Extending from `Hello\Services\Core\Repository\Abstracts\Repository` give you all the essential function that a repository could have like (`find`, `create`, `update` and much more), so no need to write them manually.
+Extending from `Hello\Modules\Core\Repository\Abstracts\Repository` give you all the essential function that a repository could have like (`find`, `create`, `update` and much more), so no need to write them manually.
 
 MUST define the the model searchable fields on the repository to make it easely for the API users to play with your API using the query parameters like (`?search=text`,...)
 

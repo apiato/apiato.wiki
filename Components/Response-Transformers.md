@@ -13,7 +13,7 @@ For more information about the `Transformers` read [this](http://fractal.thephpl
 `Transformer` Class:
 
 ```php
-use Hello\Services\Core\Transformer\Abstracts\Transformer;
+use Hello\Modules\Core\Transformer\Abstracts\Transformer;
 use Hello\Modules\User\Models\User;
 
 class UserTransformer extends Transformer
@@ -60,7 +60,7 @@ You can request data with their relationships directly from the API call using `
 ```php
 namespace Hello\Modules\Account\Transformers;
 
-use Hello\Services\Core\Transformer\Abstracts\Transformer;
+use Hello\Modules\Core\Transformer\Abstracts\Transformer;
 use Hello\Modules\Account\Models\Account;
 use Hello\Modules\Tag\Transformers\TagTransformer;
 use Hello\Modules\User\Transformers\UserTransformer;
@@ -109,6 +109,6 @@ To get Tags with User use the comma separator: `?include=tags,user`.
 
 Each `Transformer` MUST have a `transform` function
 
-Every `Transformer` SHOULD extend from `Hello\Services\Core\Transformer\Abstracts\Transformer`.
+Every `Transformer` SHOULD extend from `Hello\Modules\Core\Transformer\Abstracts\Transformer`.
 
 For more information about the `Transformers` concept, read [this](http://fractal.thephpleague.com/transformers/).

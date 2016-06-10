@@ -18,7 +18,7 @@ For more information about the `Service Providers` read [this](https://laravel.c
 `Service Provider` Class (belongs to a `User Module`):
 
 ```php
-use Hello\Services\Core\Framework\Abstracts\ServiceProvider;
+use Hello\Modules\Core\Framework\Abstracts\ServiceProvider;
 use Hello\Modules\User\Contracts\UserRepositoryInterface;
 use Hello\Modules\User\Repositories\Eloquent\UserRepository;
 
@@ -48,7 +48,7 @@ And the Module Main Service Provider (**XxxxServiceProvider**) MUST be registere
 
 Every Module Main `Service Provider` must be registered inside the **MasterServiceProvider** `(src/Services/Core/Providers/MasterServiceProvider.php)`.
 
-All the Routes Service Providers SHOULD extend from `Hello\Services\Core\Route\Providers\ApiRouteServiceProvider`. And all the Module Main Service Providers SHOULD extend from `Hello\Services\Core\Framework\Abstracts\ServiceProvider`.
+All the Routes Service Providers SHOULD extend from `Hello\Modules\Core\Route\Providers\ApiRouteServiceProvider`. And all the Module Main Service Providers SHOULD extend from `Hello\Modules\Core\Framework\Abstracts\ServiceProvider`.
 
 
 
@@ -74,6 +74,6 @@ In case of Laravel make sure that `MasterServiceProvider` is registered inside t
 
 ```php
 'providers' => [
-	Hello\Services\Core\Providers\MasterServiceProvider::class,
+	Hello\Modules\Core\Providers\MasterServiceProvider::class,
 ],
 ```

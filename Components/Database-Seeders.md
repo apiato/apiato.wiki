@@ -52,7 +52,7 @@ class SeedRolesAndPermissions extends Seeder
 
 ####Notes:
 
-Every Seeder from any Module or Service must be registered in the `Hello\Services\Core\Seeders\DatabaseSeeder` (Careful this is NOT the default `DatabaseSeeder.php`, this one is in the `Services/Core/Seeders` directory). See below for how to register your Seeder.
+Every Seeder from any Module or Service must be registered in the `Hello\Modules\Core\Seeders\DatabaseSeeder` (Careful this is NOT the default `DatabaseSeeder.php`, this one is in the `Services/Core/Seeders` directory). See below for how to register your Seeder.
 
 
 
@@ -62,15 +62,15 @@ Every Seeder from any Module or Service must be registered in the `Hello\Service
 
 #### Register a Seeder Class
 
-Go to `Hello\Services\Core\Seeders\DatabaseSeeder` and add your Seeser class in the `$seeders` property.
+Go to `Hello\Modules\Core\Seeders\DatabaseSeeder` and add your Seeser class in the `$seeders` property.
 
 
 #### Run the Seeders
 
-After registering the seeders in `Hello\Services\Core\Seeders\DatabaseSeeder` run this command:
+After registering the seeders in `Hello\Modules\Core\Seeders\DatabaseSeeder` run this command:
 
 ```shell
-php artisan db:seed --class="Hello\Services\Core\Seeders\DatabaseSeeder"
+php artisan db:seed --class="Hello\Modules\Core\Seeders\DatabaseSeeder"
 ```
 
 To run Specific Seeder class you can specific it's class in the parameter as follow:

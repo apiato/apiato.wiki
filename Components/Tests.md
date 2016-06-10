@@ -16,7 +16,7 @@ Functional `Test` Class:
 
 ```php
 use Illuminate\Foundation\Testing\DatabaseMigrations;
-use Hello\Services\Core\Test\Abstracts\TestCase;
+use Hello\Modules\Core\Test\Abstracts\TestCase;
 
 class LoginEndpointTest extends TestCase
 {
@@ -63,7 +63,7 @@ class LoginEndpointTest extends TestCase
 
 ####Notes:
 
-All the `Tests` SHOULD extend from `Hello\Services\Core\Test\Abstracts\TestCase`.
+All the `Tests` SHOULD extend from `Hello\Modules\Core\Test\Abstracts\TestCase`.
 
 *(Additional `Tests` types are Integration Tests and Acceptance Tests).*
 

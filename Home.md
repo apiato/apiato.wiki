@@ -176,7 +176,7 @@ php artisan migrate
 2) Seed the database: 
 
 ```shell
-php artisan db:seed --class="Hello\Services\Core\Seeders\DatabaseSeeder"
+php artisan db:seed --class="Hello\Modules\Core\Seeders\DatabaseSeeder"
 ```
 
 3) Done! *The project is now yours and is ready for use* : )

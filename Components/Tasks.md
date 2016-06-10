@@ -26,7 +26,7 @@ For more info visit this [link](https://github.com/Mahmoudz/Freestyle-Architectu
 ```php
 use Exception;
 use Illuminate\Support\Facades\Hash;
-use Hello\Services\Core\Task\Abstracts\Task;
+use Hello\Modules\Core\Task\Abstracts\Task;
 use Hello\Modules\User\Contracts\UserRepositoryInterface;
 use Hello\Modules\User\Exceptions\AccountFailedException;
 use Hello\Services\Authentication\Portals\AuthenticationService;
