@@ -134,11 +134,13 @@ homestead up --provision
 
 **Note:** you will need to have Docker installed on your machine. Refer to the [LaraDock documentation](https://github.com/LaraDock/laradock#installation) for help.
 
-1) Install LaraDock on the root directory
+1) Navigate into the `docker-helloapi` directory:
 
 ```shell
-git submodule add https://github.com/LaraDock/laradock.git
+cd docker-helloapi
 ```
+This directory contains a `docker-compose.yml` file. (From the LaraDock project).
+
 
 2) Run the Docker containers:
 
