@@ -12,7 +12,7 @@ For more information about the `Models factories ` read [this](https://laravel.c
 Factory Generaotr for a User:
 
 ```php
-$factory->define(Mega\Modules\User\Models\User::class, function (Faker\Generator $faker) {
+$factory->define(Hello\Modules\User\Models\User::class, function (Faker\Generator $faker) {
     return [
         'name'     => $faker->name,
         'email'    => $faker->email,
@@ -31,14 +31,14 @@ $accounts = factory(Account::class, 3)->create();
 Usage with relationships:
 
 ```php
-$factory->define(Mega\Modules\Account\Models\Account::class, function (Faker\Generator $faker) {
+$factory->define(Hello\Modules\Account\Models\Account::class, function (Faker\Generator $faker) {
     return [
-        'user_id'  => factory(Mega\Modules\User\Models\User::class)->create()->id,
+        'user_id'  => factory(Hello\Modules\User\Models\User::class)->create()->id,
         'url'      => $faker->url,
         'username' => $faker->userName,
         'secret'   => $faker->password(),
         'note'     => $faker->text(100),
-        'tag_id'   => factory(Mega\Modules\Account\Models\Tag::class)->create()->id,
+        'tag_id'   => factory(Hello\Modules\Account\Models\Tag::class)->create()->id,
     ];
 });
 ```

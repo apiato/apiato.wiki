@@ -72,7 +72,7 @@ The default format uses the following skeleton:
       "current_page": 999,
       "total_pages": 999,
       "links": {
-        "next": "http://api.mega.pro/accounts?page=999"
+        "next": "http://api.hello.dev/accounts?page=999"
       }
     }
   }
@@ -93,7 +93,7 @@ When data is paginated the response payload will contain a `meta` description ab
       "current_page": 1,
       "total_pages": 2,
       "links": {
-        "next": "http://api.mega.pro/accounts?page=2"
+        "next": "http://api.hello.dev/accounts?page=2"
       }
     }
   }
@@ -219,7 +219,7 @@ When data is paginated the response payload will contain a `meta` description ab
       "current_page": 1,
       "total_pages": 2,
       "links": {
-        "next": "http://api.mega.pro/accounts?page=2"
+        "next": "http://api.hello.dev/accounts?page=2"
       }
     }
   }

@@ -23,10 +23,10 @@ For more info visit this [link](https://github.com/Mahmoudz/Freestyle-Architectu
 `Controller` Class:
 
 ```php
-use Mega\Services\Core\Controller\Abstracts\ApiController;
-use Mega\Modules\User\Requests\LoginRequest;
-use Mega\Modules\User\Tasks\LoginTask;
-use Mega\Modules\User\Transformers\UserTransformer;
+use Hello\Services\Core\Controller\Abstracts\ApiController;
+use Hello\Modules\User\Requests\LoginRequest;
+use Hello\Modules\User\Tasks\LoginTask;
+use Hello\Modules\User\Transformers\UserTransformer;
 
 class LoginController extends ApiController
 {
@@ -59,7 +59,7 @@ Every `Controller` SHOULD have a single function `handle`.
 
 `Controllers` can be for **Web** or for **API**. 
 
-**Web** `Controllers` SHOULD extend from `Mega\Services\Core\Controller\Abstracts\WebController`.
+**Web** `Controllers` SHOULD extend from `Hello\Services\Core\Controller\Abstracts\WebController`.
 
 
-**Api** `Controllers` SHOULD extend from `Mega\Services\Core\Controller\Abstracts\ApiController`.
+**Api** `Controllers` SHOULD extend from `Hello\Services\Core\Controller\Abstracts\ApiController`.

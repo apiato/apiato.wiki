@@ -78,7 +78,7 @@ php artisan key:generate && php artisan jwt:generate
 
 #### - Using Laravel Homestead:
 
-*W'll use `mega.pro` as local domain (you can change it if you want).*
+*W'll use `hello.dev` as local domain (you can change it if you want).*
 
 1) Configure Homestead:
 
@@ -88,20 +88,20 @@ php artisan key:generate && php artisan jwt:generate
 homestead edit
 ```
 	
-1.2) Map the `api.mega.pro` domain to the project public directory - Example: 
+1.2) Map the `api.hello.dev` domain to the project public directory - Example: 
 
 ```yaml
 sites:
-	- map: api.mega.pro
+	- map: api.hello.dev
   	  to: /{full-path-to}/Hello-API/server/public
 ```
 
-1.3) You can also map other domains like `mega.pro` and `admin.mega.pro` to the user web apps:
+1.3) You can also map other domains like `hello.dev` and `admin.hello.dev` to the user web apps:
 
 ```yaml
-	- map: mega.pro
+	- map: hello.dev
   	  to: /{full-path-to}/Hello-API/clients/web/user
-	- map: admin.mega.pro
+	- map: admin.hello.dev
   	  to: /{full-path-to}/Hello-API/clients/web/admin
 ```
 
@@ -113,9 +113,9 @@ sites:
 2.2) Map the domains to the Vagrant IP Address: 
    
 ```text
-192.168.10.10   mega.pro
-192.168.10.10   api.mega.pro
-192.168.10.10   admin.mega.pro
+192.168.10.10   hello.dev
+192.168.10.10   api.hello.dev
+192.168.10.10   admin.hello.dev
 ```
    
 2.3) Run the Virtual Machine:
@@ -130,7 +130,7 @@ homestead up --provision
 
 #### - Using Docker (with LaraDock):
 
-*W'll use `mega.pro` as local domain (you can change it if you want).*
+*W'll use `hello.dev` as local domain (you can change it if you want).*
 
 **Note:** you will need to have Docker installed on your machine. Refer to the [LaraDock documentation](https://github.com/LaraDock/laradock#installation) for help.
 
@@ -162,7 +162,7 @@ a. To migrate the Database you must first publish the migration files from the M
 Publishing `User` Module Migrations:
 
 ```php
-php artisan vendor:publish --provider="Mega\Modules\User\Providers\UserServiceProvider"
+php artisan vendor:publish --provider="Hello\Modules\User\Providers\UserServiceProvider"
 ```
 
 b. Now you can run the migration artisan command:
@@ -174,7 +174,7 @@ php artisan migrate
 2) Seed the database: 
 
 ```shell
-php artisan db:seed --class="Mega\Services\Core\Seeders\DatabaseSeeder"
+php artisan db:seed --class="Hello\Services\Core\Seeders\DatabaseSeeder"
 ```
 
 3) Done! *The project is now yours and is ready for use* : )
@@ -189,7 +189,7 @@ php artisan db:seed --class="Mega\Services\Core\Seeders\DatabaseSeeder"
 1) Open your browser and visit the api domain
  
 ```text
-http://api.mega.pro
+http://api.hello.dev
 ```
 
 You should see a JSON response the message: `Welcome to Hello API.`
@@ -198,10 +198,10 @@ You should see a JSON response the message: `Welcome to Hello API.`
 
 *To make the calls you can use [Postman](https://www.getpostman.com/), [HTTPIE](https://github.com/jkbrzt/httpie) or any other tool you prefer.*
 
-Let's test the (user registration) endpoint `http://api.mega.pro/register ` with **cURL**:
+Let's test the (user registration) endpoint `http://api.hello.dev/register ` with **cURL**:
 
 ```
-curl -X POST -H "Accept: application/json" -F "email=test@something.com" -F "password=secret#pass" -F "name=John Doe" "http://api.mega.pro/register"
+curl -X POST -H "Accept: application/json" -F "email=test@something.com" -F "password=secret#pass" -F "name=John Doe" "http://api.hello.dev/register"
 ```
 
 You should get response like this:

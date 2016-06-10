@@ -13,7 +13,7 @@ For more information about the `Criteria` read [this](https://github.com/andersa
 `Criteria` Class:
 
 ```php
-use Mega\Services\Core\Repository\Abstracts\Criteria;
+use Hello\Services\Core\Repository\Abstracts\Criteria;
 use Prettus\Repository\Contracts\RepositoryInterface as PrettusRepositoryInterface;
 
 class OrderByCreationDateDescendingCriteria extends Criteria
@@ -45,9 +45,9 @@ Usage from `Task`:
 `Criteria` Class that accepts data:
 
 ```php
-namespace Mega\Services\Core\Repository\Criterias\Eloquent;
+namespace Hello\Services\Core\Repository\Criterias\Eloquent;
 
-use Mega\Services\Core\Repository\Abstracts\Criteria;
+use Hello\Services\Core\Repository\Abstracts\Criteria;
 use Prettus\Repository\Contracts\RepositoryInterface as PrettusRepositoryInterface;
 
 class ThisUserCriteria extends Criteria

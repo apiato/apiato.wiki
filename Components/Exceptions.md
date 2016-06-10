@@ -13,7 +13,7 @@
 `Exception` Class:
 
 ```php
-use Mega\Services\Core\Exception\Abstracts\ApiException;
+use Hello\Services\Core\Exception\Abstracts\ApiException;
 use Symfony\Component\HttpFoundation\Response;
 
 class AccountFailedException extends ApiException

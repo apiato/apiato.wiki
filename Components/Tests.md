@@ -16,7 +16,7 @@ Functional `Test` Class:
 
 ```php
 use Illuminate\Foundation\Testing\DatabaseMigrations;
-use Mega\Services\Core\Test\Abstracts\TestCase;
+use Hello\Services\Core\Test\Abstracts\TestCase;
 
 class LoginEndpointTest extends TestCase
 {
@@ -26,8 +26,8 @@ class LoginEndpointTest extends TestCase
 
     public function testLoginExistingUser_()
     {
-        $name = 'Mega';
-        $email = 'mega@mail.dev';
+        $name = 'Hello';
+        $email = 'testing@hello.dev';
         $password = 'secret';
 
         $userDetails = [
@@ -63,7 +63,7 @@ class LoginEndpointTest extends TestCase
 
 ####Notes:
 
-All the `Tests` SHOULD extend from `Mega\Services\Core\Test\Abstracts\TestCase`.
+All the `Tests` SHOULD extend from `Hello\Services\Core\Test\Abstracts\TestCase`.
 
 *(Additional `Tests` types are Integration Tests and Acceptance Tests).*
 

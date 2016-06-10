@@ -21,7 +21,7 @@ apidoc -f .php -i src -o public/documentation
 
 >Every time you do changes in the DocBlock of the Routes file you need to run this command.
 
-2 - visit this domain `http://api.mega.pro/documentation/`
+2 - visit this domain `http://api.hello.dev/documentation/`
 
 ### Reusable DockBlocks across different Routes files
 The reusable DocBlocks can be defined in this file `server/src/Services/ApiDocs/ApiDocs.php`, they will automatically be detected and used in any of your routes files.
@@ -39,7 +39,7 @@ Edit the `apidoc.json` file on the root of your project.
   "version": "1.0.0",
   "description": "Hello API Description",
   "title": "Hello API TITLE",
-  "url" : "https://api.mega.pro"
+  "url" : "https://api.hello.dev"
 }
 ```
 

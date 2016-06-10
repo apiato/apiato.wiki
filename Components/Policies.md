@@ -14,7 +14,7 @@ For more information about the `Policies` read [this](https://laravel.com/docs/5
 
 ```php
 use Illuminate\Auth\Access\HandlesAuthorization;
-use Mega\Modules\User\Models\User;
+use Hello\Modules\User\Models\User;
 
 class UserPolicy
 {

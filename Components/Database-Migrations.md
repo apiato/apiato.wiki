@@ -55,7 +55,7 @@ Then using the `Module` `Service Provider` they will be published to the Framewo
 So before you are able to call that migration (`php artisan migrate`) publish the Module Migrations (this example will publish the `User` Module Migrations):
 
 ```shell
-php artisan vendor:publish --provider="Mega\Modules\User\Providers\UserServiceProvider"
+php artisan vendor:publish --provider="Hello\Modules\User\Providers\UserServiceProvider"
 ```
 
 

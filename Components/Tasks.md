@@ -26,10 +26,10 @@ For more info visit this [link](https://github.com/Mahmoudz/Freestyle-Architectu
 ```php
 use Exception;
 use Illuminate\Support\Facades\Hash;
-use Mega\Services\Core\Task\Abstracts\Task;
-use Mega\Modules\User\Contracts\UserRepositoryInterface;
-use Mega\Modules\User\Exceptions\AccountFailedException;
-use Mega\Services\Authentication\Portals\AuthenticationService;
+use Hello\Services\Core\Task\Abstracts\Task;
+use Hello\Modules\User\Contracts\UserRepositoryInterface;
+use Hello\Modules\User\Exceptions\AccountFailedException;
+use Hello\Services\Authentication\Portals\AuthenticationService;
 
 class CreateUserTask extends Task
 {

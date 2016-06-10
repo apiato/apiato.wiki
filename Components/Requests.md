@@ -20,7 +20,7 @@ For more information about the `Requests` concept check [this](https://laravel.c
 `Request` Class:
 
 ```php
-use Mega\Services\Core\Request\Abstracts\Request;
+use Hello\Services\Core\Request\Abstracts\Request;
 
 class UpdateUserRequest extends Request
 {
@@ -72,6 +72,6 @@ Requests SHOULD only be injected in the `Controllers`. They automatically apply 
 
 Every `Request` MUST have a `rules` function, returning an arrays of the validation rules.
 
-Every `Request` SHOULD extend from `Mega\Services\Core\Request\Abstracts\Request`.
+Every `Request` SHOULD extend from `Hello\Services\Core\Request\Abstracts\Request`.
 
 

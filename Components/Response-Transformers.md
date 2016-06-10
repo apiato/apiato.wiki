@@ -13,8 +13,8 @@ For more information about the `Transformers` read [this](http://fractal.thephpl
 `Transformer` Class:
 
 ```php
-use Mega\Services\Core\Transformer\Abstracts\Transformer;
-use Mega\Modules\User\Models\User;
+use Hello\Services\Core\Transformer\Abstracts\Transformer;
+use Hello\Modules\User\Models\User;
 
 class UserTransformer extends Transformer
 {
@@ -58,12 +58,12 @@ return $this->response->paginator($users, new UserTransformer());
 You can request data with their relationships directly from the API call using `include=tags,user`. But first the Transformer need to have the `availableIncludes` defined with their functions like this:
 
 ```php
-namespace Mega\Modules\Account\Transformers;
+namespace Hello\Modules\Account\Transformers;
 
-use Mega\Services\Core\Transformer\Abstracts\Transformer;
-use Mega\Modules\Account\Models\Account;
-use Mega\Modules\Tag\Transformers\TagTransformer;
-use Mega\Modules\User\Transformers\UserTransformer;
+use Hello\Services\Core\Transformer\Abstracts\Transformer;
+use Hello\Modules\Account\Models\Account;
+use Hello\Modules\Tag\Transformers\TagTransformer;
+use Hello\Modules\User\Transformers\UserTransformer;
 
 class AccountTransformer extends Transformer
 {
@@ -109,6 +109,6 @@ To get Tags with User use the comma separator: `?include=tags,user`.
 
 Each `Transformer` MUST have a `transform` function
 
-Every `Transformer` SHOULD extend from `Mega\Services\Core\Transformer\Abstracts\Transformer`.
+Every `Transformer` SHOULD extend from `Hello\Services\Core\Transformer\Abstracts\Transformer`.
 
 For more information about the `Transformers` concept, read [this](http://fractal.thephpleague.com/transformers/).
