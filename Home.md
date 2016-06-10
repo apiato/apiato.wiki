@@ -3,31 +3,7 @@
 
 `Hello API` is built to be customized by you.
 
-On the root directory you will find 2 folders `server` and `clients`.
-
-- The `server` folder contains the Back-End code of server Application (API).
-- The `clients` folder is where you put your Front-End Applications code (User App & Admin App).
-
-
-##### The basic Folders Structure looks like this:
-
-<pre>
-├── server
-│   ├── src
-│   │   ├── Modules
-│   │   └── Services
-└── clients
-    ├── mobile
-    │   ├── iPhone
-    │   └── Android
-    └── web
-        ├── Admin
-        └── User
-</pre>
-
-
-The Server Side Code, is architected using a super easy yet powerful Software Architecture called the **Freestyle Architecture**.
-
+The Hello-API Code is architected using a super easy yet powerful Software Architecture called the **Freestyle Architecture**.
 You MUST read it's little cute [Documentation](https://github.com/Mahmoudz/Freestyle-Architecture) to be able to easily understand how the code is structured.
 
 
@@ -36,7 +12,8 @@ You MUST read it's little cute [Documentation](https://github.com/Mahmoudz/Frees
 <a name="requirements"></a>
 ## Requirements
 
-1. [Composer](https://getcomposer.org/download/) (for PHP Packages)
+- [GIT](https://git-scm.com/downloads)
+- [Composer](https://getcomposer.org/download/)
 
 
 
@@ -45,7 +22,7 @@ You MUST read it's little cute [Documentation](https://github.com/Mahmoudz/Frees
 <a name="installation"></a>
 ## Installation
 
-**A) Application Setup:**
+### A) Application Setup:
 
 1) Clone the project:
  
@@ -53,25 +30,19 @@ You MUST read it's little cute [Documentation](https://github.com/Mahmoudz/Frees
 git clone https://github.com/Mahmoudz/Hello-API.git
  ```
 
-2) Open your Terminal and navigate to the `server` directory:
-
-```shell
-cd Hello-API/server
-```
-
-3) Install the PHP dependency packages: 
+2) Install the PHP dependency packages: 
 
 ```shell
 composer install
 ```
 
-4) Provide some Laravel permissions:
+3) Provide some Laravel permissions:
 
 ```shell
 sudo chmod -R 777 storage && sudo chmod -R 777 bootstrap/cache
 ```
 
-5) Create `.env` file and copy the content of `.env.example` inside it.
+4) Create `.env` file and copy the content of `.env.example` inside it.
 
 ```shell
 cp .env.example .env
@@ -79,7 +50,7 @@ cp .env.example .env
 
 *Check all the variables and edit whatever you want.*
 
-6) Generate some random keys `APP_KEY` and `JWT_SECRET`.
+5) Generate some random keys `APP_KEY` and `JWT_SECRET`.
 
 ```shell
 php artisan key:generate && php artisan jwt:generate
@@ -87,39 +58,27 @@ php artisan key:generate && php artisan jwt:generate
 
 **Note:** make sure the `JWT_SECRET` is set in the `.env` file. If it still having the default value `xXxXx` then you have to place it manually.
 
-6) Migrate the Database: 
-
-a. To migrate the Database you must first publish the migration files from the Modules to the framework migrations directory. 
-
-Publishing `User` Module Migrations:
-
-```php
-php artisan vendor:publish --provider="Mega\Modules\User\Providers\UserServiceProvider"
-```
-
-b. Now you can run the migration artisan command:
-
-```shell
-php artisan migrate
-```
-
-7) Seed the database: 
-
-```shell
-php artisan db:seed --class="Mega\Services\Core\Seeders\DatabaseSeeder"
-```
-
-8) Done! *The project is now yours and is ready for hosting* : )
 
 
->If you have any error or you are facing any problem, please do open an [Issue](https://github.com/Mahmoudz/Hello-API/issues) so we can help you.
+
+
+
+
+
+<br>
+<br>
+
+
+### B) Development Environment Setup:
+
+`Hello API` can run on top of [Laravel Homestead](https://laravel.com/docs/master/homestead) or [Docker](https://www.docker.com/) (using [LaraDock](https://github.com/LaraDock/laradock)). W'll show you how to use both tools, so you can pick one.
+
 
 <br>
 
-**B) Hosting Setup:**
+#### - Using Laravel Homestead:
 
-*I'll show you, how to use Laravel [Homestead](https://laravel.com/docs/master/homestead) on development, (with the local domain `mega.pro`). <br> However if you prefer you can use [LaraDock](https://github.com/LaraDock/laradock) it's a much better and faster alternative to Homestead.*
-
+*W'll use `mega.pro` as local domain (you can change it if you want).*
 
 1) Configure Homestead:
 
@@ -167,13 +126,73 @@ homestead up --provision
 
 <br>
 
-**C) Testing:**
-   
+
+
+#### - Using Docker (with LaraDock):
+
+*W'll use `mega.pro` as local domain (you can change it if you want).*
+
+**Note:** you will need to have Docker installed on your machine. Refer to the [LaraDock documentation](https://github.com/LaraDock/laradock#installation) for help.
+
+1) Install LaraDock on the root directory
+
+```shell
+git submodule add https://github.com/LaraDock/laradock.git
+```
+
+2) Run the Docker containers:
+
+```shell
+docker-compose up -d nginx mysql redis
+```
+
+3) Make sure you are setting the `Docker IP` as `Host` for the `DB` and `Redis`  in your `.env` file.
+
+<br>
+<br>
+
+
+### C) Database Setup:
+
+
+1) Migrate the Database: 
+
+a. To migrate the Database you must first publish the migration files from the Modules to the framework migrations directory. 
+
+Publishing `User` Module Migrations:
+
+```php
+php artisan vendor:publish --provider="Mega\Modules\User\Providers\UserServiceProvider"
+```
+
+b. Now you can run the migration artisan command:
+
+```shell
+php artisan migrate
+```
+
+2) Seed the database: 
+
+```shell
+php artisan db:seed --class="Mega\Services\Core\Seeders\DatabaseSeeder"
+```
+
+3) Done! *The project is now yours and is ready for use* : )
+
+
+<br>
+<br>
+
+
+### D) Testing:
+
 1) Open your browser and visit the api domain
  
 ```text
 http://api.mega.pro
 ```
+
+You should see a JSON response the message: `Welcome to Hello API.`
 
 2) Make some HTTP calls to the API now
 
