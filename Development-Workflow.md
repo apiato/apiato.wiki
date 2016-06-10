@@ -21,6 +21,8 @@
 
 1. Create a Module *(just an empty folder on the Modules layer)*.
 
+1. Register the Module in the `config/modules.php` config file.
+
 1. Create the Main `Service Provider` for this Module, (rename it to the Module name).
 
 1. Create the Routes `Service Provider`, and registere it in the Main `Service Provider`.
@@ -36,8 +38,6 @@
 1. Creare a `Repository Interface` for every `Repository`, and bind the interfaces with the implementations in the `Service Provider`.
 
 1. Create `Model Factory` (Fakers) for every Model.
-
-1. Register the Module Main `Service Provider` in the Master `src/Services/Core/Framework/Providers/MasterServiceProvider.php`.
 
 1. Create an empty Tests folder and include it's path in the TestSuite of the phpunit XML config file `phpunit.xml`
 
