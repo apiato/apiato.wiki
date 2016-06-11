@@ -10,6 +10,9 @@
 	* [Request & Response](API-Request-and-Response)
 	* [Supported Parameters](API-Parameters)
 	* [Documentation Generator](API-Doc-Generator)
+* Layers
+	* [Modules](Modules)
+	* [Services](Services)
 * Components
 	* [Routes](Routes)
 	* [Controllers](Controllers)
