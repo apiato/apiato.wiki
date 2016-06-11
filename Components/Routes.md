@@ -87,18 +87,48 @@ Each `Endpoint` SHOULD have a dedicated `Controller` for it.
 
 An `Endpoint` SHOULD only call the `handle` Function on it's `Controller`.
 
-Each `Routes` file SHOULD represent a version of your API (example: `src/Modules/User/Routes/Api/v1.php`).
+You can have many routes files in the same `Module` where each `Route` file can represent a version of the API (example: `src/Modules/User/Routes/Api/v1.php`).
 
+`Routes` MUST be created inside the `Api` and `Web` directories which lives inside a `Routes` directory, as follow (this is case sensitive):
 
+```
+- Routes
+	- Api
+		- v1.php
+		- v2.php
+		- ...
+	- Web
+		- main.php
+		- ...
+```
 
 
 
 ###Knowledge Base:
 
 
-####Add more route files (example adding a route file for the API v2):
+####Register route files:
 
-Created your Route file first. Then go the Module Routes Service Provider (Example for a User Module would be: `src/Modules/User/Providers/RoutesServiceProvider.php`) and register your new Route file in the `map` function.
+You MUST register every route you create, to register a route:
+
+1) Create the Route file (example: `Routes/Api/v2.php`).
+
+2) Go to the `config/modules.php` config file and set your route name (and version in case of API routes) inside the registered Model. Example:
+
+```
+'register' => [
+    'MyModule' => [
+        'routes' => [
+            'api' => [
+                ['fileName' => 'v2', 'versionNumber' => '2']
+            ],
+            'web' => [
+					...
+            ]
+        ]
+    ],
+],
+```
 
 
 
@@ -110,7 +140,7 @@ To protect an Endpoint, add the the `api.auth` middleware to it.
 
 ####Rate limiting:
 
-The API rate limiting middleware is applied to all the Module Endpoints by default, to remove it edit the Module `RoutesServiceProvider.php ` file.
+The API rate limiting middleware is applied to all the Module Endpoints by default, to edit the value check the `.env` file. To remove it edit the Module `RoutesServiceProvider.php` file.
 
 
 

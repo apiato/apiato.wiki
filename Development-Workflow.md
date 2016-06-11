@@ -5,9 +5,20 @@
 1. Write the objects (models) of the application with their attributes and relationships.
 
 
-###Write API Documentation
+###Setup
 
 1. Get a copy of the `Hello API` Starter.
+
+1. Create a Module *(just an empty folder on the Modules layer)*.
+
+1. Register the Module in the `config/modules.php` config file.
+
+1. Create the Main `Service Provider` for this Module, (name it based on its Module name).
+
+
+###Write API Documentation
+
+1. Create `Routes` files. And register them in the config file.
 
 1. Write your Endpoints as comments in the `Routes` file *(to be implemented 1 by 1 during the development*).
 
@@ -17,13 +28,8 @@
 
 
 ###Create Module 
-*(repeat these steps for every Module)*
+*(repeat these steps for every Module, with steps 2 from the above section)*
 
-1. Create a Module *(just an empty folder on the Modules layer)*.
-
-1. Register the Module in the `config/modules.php` config file.
-
-1. Create the Main `Service Provider` for this Module, (name it based on its Module name).
 
 1. Create a `Model` in the Module folder *(could have more than one)*.
 
