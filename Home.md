@@ -93,7 +93,7 @@ homestead edit
 ```yaml
 sites:
 	- map: api.hello.dev
-  	  to: /{full-path-to}/Hello-API/server/public
+  	  to: /{full-path-to}/Hello-API/public
 ```
 
 1.3) You can also map other domains like `hello.dev` and `admin.hello.dev` to the user web apps:

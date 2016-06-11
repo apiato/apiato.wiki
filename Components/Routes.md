@@ -87,7 +87,7 @@ Each `Endpoint` SHOULD have a dedicated `Controller` for it.
 
 An `Endpoint` SHOULD only call the `handle` Function on it's `Controller`.
 
-Each `Routes` file SHOULD represent a version of your API (example: `server/src/Modules/User/Routes/Api/v1.php`).
+Each `Routes` file SHOULD represent a version of your API (example: `src/Modules/User/Routes/Api/v1.php`).
 
 
 

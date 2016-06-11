@@ -41,7 +41,7 @@ Check the [Hosting Setup] secion in the [Installation] giude.
 
 Bu default this feature is turned off.
 
-To turn it on, go to the `.env` file and set `ELOQUENT_QUERY_CACHE=true`. The query result will be cleared on `create`, `update` and `delete`. However all these configurations can be changed from `server/config/repository.php`.
+To turn it on, go to the `.env` file and set `ELOQUENT_QUERY_CACHE=true`. The query result will be cleared on `create`, `update` and `delete`. However all these configurations can be changed from `config/repository.php`.
 
 
 
@@ -49,8 +49,8 @@ To turn it on, go to the `.env` file and set `ELOQUENT_QUERY_CACHE=true`. The qu
 <br>
 ### How to Debug Database Queries?
 
-From the `server/.env` set `DEBUG_DATABASE_QUERIES=true`, to enable query debugging. 
+From the `.env` set `DEBUG_DATABASE_QUERIES=true`, to enable query debugging. 
 
-For more controll of the function (print in terminal or only in Log file) open the `server/src/Services/Core/Framework/Providers/ApiBaseRouteServiceProvider.php` and check the `register` function calling `$this->debugDatabaseQueries(true);`.
+For more controll of the function (print in terminal or only in Log file) open the `src/Services/Core/Framework/Providers/ApiBaseRouteServiceProvider.php` and check the `register` function calling `$this->debugDatabaseQueries(true);`.
 
-The `debugDatabaseQueries` function is defined in the `server/src/Services/Core/Framework/Traits/MasterServiceProviderTrait.php` file.
+The `debugDatabaseQueries` function is defined in the `src/Services/Core/Framework/Traits/MasterServiceProviderTrait.php` file.

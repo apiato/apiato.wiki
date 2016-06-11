@@ -106,4 +106,4 @@ ddj($json)
 migrateDatabase()
 ```
 
-To edit these functions go to `server/src/Services/Core/Test/Traits/TestingTrait.php`.
+To edit these functions go to `src/Services/Core/Test/Traits/TestingTrait.php`.

@@ -82,7 +82,7 @@ Not recommanded to keep skipping cache as it has bad impact on the performance.
 
 
 ### Configuration
-Most of these request paraemters are configurable from the `server/config/repository.php` file.
+Most of these request paraemters are configurable from the `config/repository.php` file.
 
 
 ### More

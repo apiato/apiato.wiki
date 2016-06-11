@@ -273,7 +273,7 @@ FRACTAL_SERIALIZER=DataArray
 
 The Supported Serializers are (`JsonApi`, `DataArray` and `Array`).
 
-Check out the `overrideDefaultFractalSerializer()` inside the `boot()` function of the `server/src/Services/Core/Framework/Providers/MasterServiceProvider.php` file.
+Check out the `overrideDefaultFractalSerializer()` inside the `boot()` function of the `src/Services/Core/Framework/Providers/MasterServiceProvider.php` file.
 
 ### More
 For more details check out this [link](https://github.com/dingo/api/wiki/Errors-And-Error-Responses)

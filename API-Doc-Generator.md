@@ -13,7 +13,7 @@ As convention, all the Endpoints DocBlocks should be written in the Routes files
 
 ### Usage
 
-1 - Run this command from the root directory of the Laravel installation `server/`:
+1 - Run this command from the root directory:
 
 ```shell
 apidoc -f .php -i src -o public/documentation
@@ -24,10 +24,10 @@ apidoc -f .php -i src -o public/documentation
 2 - visit this domain `http://api.hello.dev/documentation/`
 
 ### Reusable DockBlocks across different Routes files
-The reusable DocBlocks can be defined in this file `server/src/Services/ApiDocs/ApiDocs.php`, they will automatically be detected and used in any of your routes files.
+The reusable DocBlocks can be defined in this file `src/Services/ApiDocs/ApiDocs.php`, they will automatically be detected and used in any of your routes files.
 
 ### Documentation Code
-The documentation code is in `server/public/documentation`
+The documentation code is in `public/documentation`
 
 
 ### Documentation Configuration
