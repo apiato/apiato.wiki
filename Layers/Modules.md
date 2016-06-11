@@ -7,6 +7,24 @@
 For all info about a `Module` visit this [link](https://github.com/Mahmoudz/Freestyle-Architecture#Modules).
 
 
+###Notes:
+
+You MUST define every `Module` dependancies in the `config/modules.php` config file (to make it easier for you to track what depend on what), as follow:
+
+```
+'User' => [
+    'dependencies' => [
+        'modules'  => [],
+        'services' => [
+            'Core',
+            'Authentication'
+        ],
+    ],
+],
+],
+```
+In this example the User module depends on the Core and Authentication Services.
+
 
 
 ###Knowledge Base:
@@ -44,3 +62,5 @@ Example: registereing a `User`, `Tag` and `List` Modules
 
 ],
 ```
+
+You must always have the `Namespace` variable defined.

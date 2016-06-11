@@ -45,8 +45,6 @@
 
 1. Create an empty Tests folder and include it's path in the TestSuite of the phpunit XML config file `phpunit.xml`
 
-1. Create a json file for the dependancies `Info/dependancies.json` and define all the `Module` dependancies (Services and other Modules).
-
 ###Implement Endpoint 
 *(repeat these steps for every Endpoint)*
 
