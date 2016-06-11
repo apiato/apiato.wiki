@@ -15,7 +15,7 @@
 
 1. Publish the config files and edit them (read some config values from the `.env` file).
 
-1. Register the Master `Service Provider` `Services/Core/Providers/MasterServiceProvider.php` in the Framework.
+1. Register the Master `Service Provider` `Services/Core/Providers/CoreServiceProvider.php` in the Framework.
 
 1. Edit the default middlewears of the `app/Http/Kernel.php`.
 
@@ -53,4 +53,4 @@ From the `.env` set `DEBUG_DATABASE_QUERIES=true`, to enable query debugging.
 
 For more controll of the function (print in terminal or only in Log file) open the `src/Services/Core/Framework/Providers/ApiBaseRouteServiceProvider.php` and check the `register` function calling `$this->debugDatabaseQueries(true);`.
 
-The `debugDatabaseQueries` function is defined in the `src/Services/Core/Framework/Traits/MasterServiceProviderTrait.php` file.
+The `debugDatabaseQueries` function is defined in the `src/Services/Core/Framework/Traits/CoreServiceProviderTrait.php` file.

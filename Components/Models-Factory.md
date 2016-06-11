@@ -63,5 +63,5 @@ All the factories should be defined in this file `src/Services/Core/ModelsFactor
 
 ####Change the Models Factory path
 
-Go to the `src/Services/Core/Providers/Traits/MasterServiceProviderTrait.php` and update the `changeTheDefaultDatabaseModelsFactoriesPath` function.
+Go to the `src/Services/Core/Providers/Traits/CoreServiceProviderTrait.php` and update the `changeTheDefaultDatabaseModelsFactoriesPath` function.
 

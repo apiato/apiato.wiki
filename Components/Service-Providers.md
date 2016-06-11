@@ -9,7 +9,7 @@ Each `Module` has its own main `Service Providers`. And it MUST be named similar
 
 You can have multiple `Service Providers` inside a `Module` but all the additional internal `Service Providers` must be registered in main `Service Provider` of the Module. *See the {Register the internal Module service providers} section below for how to do this.*
 
-The main `Service Provider` will be automatically registered in the Core Service Provider `src/Services/Core/Providers/MasterServiceProvider.php`.
+The main `Service Provider` will be automatically registered in the Core Service Provider `src/Services/Core/Providers/CoreServiceProvider.php`.
 
 For more information about the `Service Providers` read [this](https://laravel.com/docs/master/providers).
 
@@ -69,10 +69,10 @@ You can add as many service providers in a Module, but in order to load them you
 
 
 ####Register the Core Service Provider in the Framework:
-In case of Laravel you MUST register the `MasterServiceProvider` (`src/Services/Core/Providers/MasterServiceProvider.php`) in the `providers` array of the `config/app.php`, like this:
+In case of Laravel you MUST register the `CoreServiceProvider` (`src/Services/Core/Providers/CoreServiceProvider.php`) in the `providers` array of the `config/app.php`, like this:
 
 ```php
 'providers' => [
-	Hello\Modules\Core\Providers\MasterServiceProvider::class,
+	Hello\Modules\Core\Providers\CoreServiceProvider::class,
 ],
 ```
