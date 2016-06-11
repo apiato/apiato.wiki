@@ -23,25 +23,23 @@
 
 1. Register the Module in the `config/modules.php` config file.
 
-1. Create the Main `Service Provider` for this Module, (rename it to the Module name).
+1. Create the Main `Service Provider` for this Module, (name it based on its Module name).
 
-1. Create the Routes `Service Provider`, and registere it in the Main `Service Provider`.
+1. Create a `Model` in the Module folder *(could have more than one)*.
 
-1. Create the `Models` in the Module folder *(could be one or more)*.
-
-1. Add the relationships between the `Models`.
+1. Add the relationships between the `Models`, in case you have many `Models`.
 
 1. Create a `Migration` file for every `Model`.
 
 1. Create a `Repository` for every `Model`.
 
-1. Creare a `Repository Interface` for every `Repository`, and bind the interfaces with the implementations in the `Service Provider`.
+1. Creare a `Repository Interface` for every `Repository`, and bind the interfaces with the implementations in the `Module` main `Service Provider`.
 
 1. Create `Model Factory` (Fakers) for every Model.
 
 1. Create an empty Tests folder and include it's path in the TestSuite of the phpunit XML config file `phpunit.xml`
 
-1. Createa json file for the dependancies `Info/dependancies.json` and define all the `Module` dependancies (Services and other Modules).
+1. Create a json file for the dependancies `Info/dependancies.json` and define all the `Module` dependancies (Services and other Modules).
 
 ###Implement Endpoint 
 *(repeat these steps for every Endpoint)*
@@ -60,13 +58,13 @@
 
 1. If the `Task` is collecting data, create a `Criteria` to apply some conditions on the query.
 
-1. Go back to the `Test` file of the `Endpoint`, and write the tests and assertions of the success and failre scnarios.
+1. Go back to the `Test` file of the `Endpoint`, and write the tests and assertions of the success and failure scnarios.
 
 ###Configurations (Optional)
 
-1. Check the environments variables in the `server/.env` and `server/phpunit.xml` files.
+1. Check the environments variables in the `.env` and `phpunit.xml` files.
 
-1. Check all the files in the `server/config`.
+1. Check all the files in the `config/`, most importantly the the `config/modules.php`.
 
 
 
