@@ -30,7 +30,6 @@ class UserServiceProvider extends ServiceProvider
     protected $defer = false;
 
     protected $providers = [
-        RoutesServiceProvider::class,
         AuthServiceProvider::class,
     ];
 
