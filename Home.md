@@ -159,12 +159,12 @@ docker-compose up -d nginx mysql redis
 
 1) Migrate the Database: 
 
-a. To migrate the Database you must first publish the migration files from the Modules to the framework migrations directory. 
+a. To migrate the Database you must first publish the migration files from the Modules directory to the framework migrations directory. 
 
-Publishing `User` Module Migrations:
+Publishing the Modules Migrations files:
 
 ```php
-php artisan vendor:publish --provider="Hello\Modules\User\Providers\UserServiceProvider"
+php artisan vendor:publish --provider="Hello\Modules\Core\Providers\CoreServiceProvider"
 ```
 
 b. Now you can run the migration artisan command:

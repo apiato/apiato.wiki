@@ -50,12 +50,12 @@ class CreateUsersTable extends Migration
 
 `Migrations` should be created inside each `Modue`.
 
-Then using the `Module` `Service Provider` they will be published to the Framework migrations directory.
+Then using the Core `Service Provider` they will be published to the Framework migrations directory.
 
-So before you are able to call that migration (`php artisan migrate`) publish the Module Migrations (this example will publish the `User` Module Migrations):
+So before you are able to use the migration (`php artisan migrate`) you must first publish them (this example will publish all the Module Migrations Files):
 
 ```shell
-php artisan vendor:publish --provider="Hello\Modules\User\Providers\UserServiceProvider"
+php artisan vendor:publish --provider="Hello\Modules\Core\Providers\CoreServiceProvider"
 ```
 
 
