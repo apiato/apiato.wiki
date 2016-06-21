@@ -11,7 +11,7 @@
 
 1. Create a Module *(just an empty folder on the Modules layer)*.
 
-1. Register the Module in the `config/modules.php` config file.
+1. Register the Module in the `config/megavel.php` config file.
 
 1. Create the Main `Service Provider` for this Module, (name it based on its Module name).
 

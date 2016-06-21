@@ -1,28 +1,6 @@
 ##Frequently Asked Questions (FAQ)
 
 
-
-
-### How to upgrade the Framework to the latest Laravel realease?
-
-1. Get a fresh copy of the latest Laravel realease.
-
-1. Copy the the Composer extra requirements and install them.
-
-1. Move the `/src` folder to the new framework folder.
-
-1. Let `composer.json` autoload the `/src` directory (using `psr-4`).
-
-1. Publish the config files and edit them (read some config values from the `.env` file).
-
-1. Register the Master `Service Provider` `Services/Core/Providers/CoreServiceProvider.php` in the Framework.
-
-1. Edit the default middlewears of the `app/Http/Kernel.php`.
-
-
-
-
-<br>
 ### Where do I put my Front-end code?
 
 The front-end Apps code should be in the `clients/web/` direcotry, separated from the Server (Laravel) App code. 

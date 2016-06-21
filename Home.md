@@ -1,17 +1,17 @@
 <a name="introduction"></a>
 ###Introduction
 
-`Hello API` is built to be customized by you.
+`Hello API` is built to be customized by you :)
 
-The Hello-API Code is architected using a super easy yet powerful Software Architecture called the **Freestyle Architecture**.
-You MUST read it's little cute [Documentation](https://github.com/Mahmoudz/Freestyle-Architecture) to be able to easily understand how the code is structured.
+The Hello-API Code is written on top of **[Megavel](https://github.com/megavel/megavel)**. Megavel is like Laravel but uses a different framework skelaton! 
 
-
+While Laravel is designed using the typical MVC Architecture. **Megavel** is designed using the **Freestyle Architecture**. DON'T WORRY everything is documented in the Megavel [documentation](https://megavel.readme.io/docs/freestyle-architecture), in general the Freestyle Architecture aims to help developers write clean code that is understandable and maintainable).
 
 
 <a name="requirements"></a>
 ## Requirements
 
+- *It is requred to read the [Megavel documentation](https://megavel.readme.io) before starting.*
 - [GIT](https://git-scm.com/downloads)
 - [Composer](https://getcomposer.org/download/)
 
@@ -39,7 +39,7 @@ composer install
 3) Provide some Laravel permissions:
 
 ```shell
-sudo chmod -R 777 storage && sudo chmod -R 777 bootstrap/cache
+sudo chmod -R 777 storage bootstrap/cache
 ```
 
 4) Create `.env` file and copy the content of `.env.example` inside it.
@@ -71,7 +71,7 @@ php artisan key:generate && php artisan jwt:generate
 
 ### B) Development Environment Setup:
 
-`Hello API` can run on top of [Laravel Homestead](https://laravel.com/docs/master/homestead) or [Docker](https://www.docker.com/) (using [LaraDock](https://github.com/LaraDock/laradock)). W'll show you how to use both tools, so you can pick one.
+`Hello API` can run on top of [Vagrant](https://www.vagrantup.com/) (using [Laravel Homestead](https://laravel.com/docs/master/homestead)) or [Docker](https://www.docker.com/) (using [LaraDock](https://github.com/LaraDock/laradock)). We'll see how to use both tools, and you can pick one.
 
 
 <br>
@@ -164,7 +164,7 @@ a. To migrate the Database you must first publish the migration files from the M
 Publishing the Modules Migrations files:
 
 ```php
-php artisan vendor:publish --provider="Hello\Modules\Core\Providers\CoreServiceProvider"
+php artisan vendor:publish --provider="App\Modules\Core\Provider\Providers\CoreServiceProvider"
 ```
 
 b. Now you can run the migration artisan command:
@@ -176,7 +176,7 @@ php artisan migrate
 2) Seed the database: 
 
 ```shell
-php artisan db:seed --class="Hello\Modules\Core\Seeders\DatabaseSeeder"
+php artisan db:seed
 ```
 
 3) Done! *The project is now yours and is ready for use* : )

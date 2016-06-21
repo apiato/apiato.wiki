@@ -3,15 +3,7 @@
 
 ####Information:
 
-The `Routes` are the first receivers (ports) of the Request in a `Module`.
-
-The `Routes` files can be **API**, **Web** or anything else.
-
-A `Route` file can contain multiple `Endpoints`.
-
-The `Endpoint ` main job is to call a particular `Controller` once a Request is made.
-
-For more info visit this [link](https://github.com/Mahmoudz/Freestyle-Architecture#Routes).
+Everything about the `Routes` can be found in this [link](https://dash.readme.io/project/megavel/v1.0/docs/routes).
 
 
 
@@ -80,61 +72,13 @@ $router->post('login', [
 ```
 
 
-####Notes:
-
-
-Each `Endpoint` SHOULD have a dedicated `Controller` for it.
-
-An `Endpoint` SHOULD only call the `handle` Function on it's `Controller`.
-
-You can have many routes files in the same `Module` where each `Route` file can represent a version of the API (example: `src/Modules/User/Routes/Api/v1.php`).
-
-`Routes` MUST be created inside the `Api` and `Web` directories which lives inside a `Routes` directory, as follow (this is case sensitive):
-
-```
-- Routes
-	- Api
-		- v1.php
-		- v2.php
-		- ...
-	- Web
-		- main.php
-		- ...
-```
-
-
 
 ###Knowledge Base:
 
 
-####Register route files:
-
-You MUST register every route you create, to register a route:
-
-1) Create the Route file (example: `Routes/Api/v2.php`).
-
-2) Go to the `config/modules.php` config file and set your route name (and version in case of API routes) inside the registered Model. Example:
-
-```
-'register' => [
-    'MyModule' => [
-        'routes' => [
-            'api' => [
-                ['fileName' => 'v2', 'versionNumber' => '2']
-            ],
-            'web' => [
-					...
-            ]
-        ]
-    ],
-],
-```
-
-
-
 ####Protect an Endpoint:
 
-To protect an Endpoint, add the the `api.auth` middleware to it.
+To protect an Endpoint, add the `api.auth` middleware to it.
 
 
 
