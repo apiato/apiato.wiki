@@ -3,15 +3,20 @@
 
 `Hello API` is built to be customized by you :)
 
-The Hello-API Code is written on top of **[Megavel](https://github.com/megavel/megavel)**. Megavel is like Laravel but uses a different framework skelaton! 
+Hello-API is built on top of **[Megavel](https://megavel.readme.io/docs)**. 
+*(Megavel is Laravel with different framework skelaton)*.
 
-While Laravel is designed using the typical MVC Architecture. **Megavel** is designed using the **Freestyle Architecture**. DON'T WORRY everything is documented in the Megavel [documentation](https://megavel.readme.io/docs/freestyle-architecture), in general the Freestyle Architecture aims to help developers write clean code that is understandable and maintainable).
+Why Megavel!? Laravel is designed based on the typica~~~~l MVC Architecture. 
+While Megavel is designed based on the **[Freestyle Architecture](https://github.com/Mahmoudz/Freestyle-Architecture)**. 
+*(Freestyle Architecture aims to help developers write clean code that is understandable and maintainable).*
+
+
 
 
 <a name="requirements"></a>
 ## Requirements
 
-- *It is requred to read the [Megavel documentation](https://megavel.readme.io) before starting.*
+- *Read the [Megavel documentation](https://megavel.readme.io/docs) before starting.*
 - [GIT](https://git-scm.com/downloads)
 - [Composer](https://getcomposer.org/download/)
 
