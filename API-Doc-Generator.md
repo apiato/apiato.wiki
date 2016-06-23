@@ -16,15 +16,13 @@ As convention, all the Endpoints DocBlocks should be written in the Routes files
 1 - Run this command from the root directory:
 
 ```shell
-apidoc -f .php -i src -o public/documentation
+apidoc -f .php -i app -o public/documentation
 ```
 
 >Every time you do changes in the DocBlock of the Routes file you need to run this command.
 
 2 - visit this domain `http://api.hello.dev/documentation/`
 
-### Reusable DockBlocks across different Routes files
-The reusable DocBlocks can be defined in this file `src/Services/ApiDocs/ApiDocs.php`, they will automatically be detected and used in any of your routes files.
 
 ### Documentation Code
 The documentation code is in `public/documentation`
