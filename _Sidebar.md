@@ -9,4 +9,5 @@
 	* [Routes DockBlock](Routes-DockBlock)
 	* [Request & Response](API-Request-and-Response)
 	* [Supported Parameters](API-Parameters)
+	* [Localization](Localization)
 	* [Documentation Generator](API-Doc-Generator)

@@ -1,22 +1,7 @@
-<a name="introduction"></a>
-###Introduction
-
-`Hello API` is built to be customized by you :)
-
-Hello-API is built on top of **[Megavel](https://megavel.readme.io/docs)**. 
-*(Megavel is Laravel with different framework skelaton)*.
-
-Why Megavel!? Laravel is designed based on the typica~~~~l MVC Architecture. 
-While Megavel is designed based on the **[Freestyle Architecture](https://github.com/Mahmoudz/Freestyle-Architecture)**. 
-*(Freestyle Architecture aims to help developers write clean code that is understandable and maintainable).*
-
-
-
-
 <a name="requirements"></a>
 ## Requirements
 
-- *Read the [Megavel documentation](https://megavel.readme.io/docs) before starting.*
+- Check the [Containers SAP Documentation](https://github.com/Mahmoudz/Containers-SAP) before starting.
 - [GIT](https://git-scm.com/downloads)
 - [Composer](https://getcomposer.org/download/)
 
