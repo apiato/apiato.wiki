@@ -1,7 +1,7 @@
 <a name="requirements"></a>
 ## Requirements
 
-- Check the [Containers SAP Documentation](https://github.com/Mahmoudz/Containers-SAP) before starting.
+- Read about the [Porto](https://github.com/Mahmoudz/Porto) Software Architectural Pattern, before starting.
 - [GIT](https://git-scm.com/downloads)
 - [Composer](https://getcomposer.org/download/)
 

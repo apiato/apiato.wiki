@@ -11,3 +11,4 @@
 	* [Supported Parameters](API-Parameters)
 	* [Localization](Localization)
 	* [Documentation Generator](API-Doc-Generator)
+	* [Tests Helpers](Tests-Helpers)
