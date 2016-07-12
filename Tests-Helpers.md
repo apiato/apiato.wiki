@@ -34,6 +34,9 @@ ddj($json)
 ```php
 migrateDatabase()
 ```
+```php
+mock($class)
+```
 
 All these functions are in the `App/Services/PHPUnitTests/Traits/TestingTrait.php`.
 
