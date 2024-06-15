@@ -33,7 +33,7 @@ _Note: Replace `../../../apiato-core` with the directory address where you have 
 ```
 Replace `8.x-dev` with `{any branch name}-dev` (Usually the latest branch or `master)
 
-### Benefits
+### Benefits:
 * Changes on core are tracked by git
 * Your changes on local `Core` are immediate and can be tested on local `Apiato` in real time (no need to push or change any version during development)
 
