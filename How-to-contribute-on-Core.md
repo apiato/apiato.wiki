@@ -36,7 +36,3 @@ Replace `8.x-dev` with `{any branch name}-dev` (Usually the latest branch or `ma
 ### Benefits:
 * Changes on core are tracked by git
 * Your changes on local `Core` are immediate and can be tested on local `Apiato` in real time (no need to push or change any version during development)
-
----
-### Support and Community
-For free community support, join our [Discord server](https://discord.gg/ryPcV4KM5k).
